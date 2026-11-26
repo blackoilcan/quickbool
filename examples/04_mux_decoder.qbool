@@ -1,0 +1,24 @@
+// Circuit 4: 2:1 Multiplexer and 2-to-4 Decoder
+input D0, D1, SEL: bit;
+input A: bit[2];
+output MUX_OUT: bit;
+output DEC_OUT: bit[4];
+
+gate MUX2 M1(SEL, D0, D1) -> MUX_OUT;
+
+DEC_OUT[0] = !A[1] & !A[0];
+DEC_OUT[1] = !A[1] & A[0];
+DEC_OUT[2] = A[1] & !A[0];
+DEC_OUT[3] = A[1] & A[0];
+
+timing {
+  clock_period = 5ns;
+  max_delay = 4ns;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 5mW;
+}
+physical {
+  max_area = 800um2;
+}

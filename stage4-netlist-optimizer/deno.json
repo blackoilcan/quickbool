@@ -1,0 +1,20 @@
+{
+  "name": "@quickbool/stage4-netlist-optimizer",
+  "version": "1.0.0",
+  "exports": {
+    ".": "./src/processor.ts",
+    "./visualizer": "./visualizer/canvas.ts"
+  },
+  "tasks": {
+    "cli": "deno run --allow-read --allow-write src/cli.ts",
+    "test": "deno test --allow-read tests/",
+    "serve": "deno run --allow-net --allow-read visualizer/server.ts"
+  },
+  "imports": {
+    "@quickbool/common": "../common/types/index.ts",
+    "@quickbool/common/units": "../common/utilities/units.ts",
+    "@quickbool/common/validators": "../common/validators/schema_validator.ts",
+    "@quickbool/common/canvas": "../common/utilities/canvas_helpers.ts",
+    "@std/assert": "jsr:@std/assert@^1.0.10"
+  }
+}

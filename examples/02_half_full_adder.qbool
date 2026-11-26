@@ -1,0 +1,33 @@
+// Circuit 2: Half Adder and Full Adder with Function Reuse
+input A, B, CIN: bit;
+output HA_SUM, HA_CARRY, FA_SUM, FA_COUT: bit;
+
+function XOR2(X: bit, Y: bit): bit {
+  return X ^ Y;
+}
+
+function AND2(X: bit, Y: bit): bit {
+  return X & Y;
+}
+
+HA_SUM   = XOR2(A, B);
+HA_CARRY = AND2(A, B);
+
+wire S1, C1, C2;
+S1      = XOR2(A, B);
+C1      = AND2(A, B);
+FA_SUM  = XOR2(S1, CIN);
+C2      = AND2(S1, CIN);
+FA_COUT = C1 | C2;
+
+timing {
+  clock_period = 5ns;
+  max_delay = 4ns;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 5mW;
+}
+physical {
+  max_area = 600um2;
+}

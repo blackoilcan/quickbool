@@ -1,0 +1,27 @@
+// Circuit 6: Small 4x4 Register-Based Memory
+memory RAM : bit[4][4];
+
+input CLK: bit;
+input ADDRESS: bit[2];
+input DATA_IN: bit[4];
+input WRITE_ENABLE: bit;
+output DATA_OUT: bit[4];
+
+on posedge CLK {
+  if (WRITE_ENABLE)
+    RAM[ADDRESS] <= DATA_IN;
+}
+
+DATA_OUT = RAM[ADDRESS];
+
+timing {
+  clock_period = 10ns;
+  max_delay = 8ns;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 12mW;
+}
+physical {
+  max_area = 3500um2;
+}

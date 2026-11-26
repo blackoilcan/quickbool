@@ -1,0 +1,232 @@
+{
+  "format": "QuickBOOL-PhysicalReport",
+  "version": "1.0",
+  "generatedBy": "stage8-physical-simulator",
+  "timestamp": "2026-11-26T18:19:17.736Z",
+  "sourceFile": "examples/02_half_full_adder.qbool",
+  "timing": {
+    "estimatedDelayPs": 69.82,
+    "criticalPathGateIds": [
+      "G1",
+      "G11",
+      "G13",
+      "G14"
+    ],
+    "criticalPathNets": [
+      "B",
+      "N1",
+      "N6",
+      "N7",
+      "FA_COUT"
+    ],
+    "gateDetails": [
+      {
+        "gateId": "G1",
+        "gateType": "XOR2",
+        "gateDelayPs": 25.72,
+        "wireDelayPs": 1.26,
+        "transitionTimePs": 52.91,
+        "arrivalTimePs": 26.98
+      },
+      {
+        "gateId": "G2",
+        "gateType": "BUF",
+        "gateDelayPs": 11.14,
+        "wireDelayPs": 0.01,
+        "transitionTimePs": 3.66,
+        "arrivalTimePs": 38.13
+      },
+      {
+        "gateId": "G3",
+        "gateType": "AND2",
+        "gateDelayPs": 18.5,
+        "wireDelayPs": 0.38,
+        "transitionTimePs": 27.93,
+        "arrivalTimePs": 18.88
+      },
+      {
+        "gateId": "G4",
+        "gateType": "BUF",
+        "gateDelayPs": 11.14,
+        "wireDelayPs": 0.01,
+        "transitionTimePs": 3.66,
+        "arrivalTimePs": 30.03
+      },
+      {
+        "gateId": "G9",
+        "gateType": "XOR2",
+        "gateDelayPs": 16.2,
+        "wireDelayPs": 0.23,
+        "transitionTimePs": 20.29,
+        "arrivalTimePs": 43.41
+      },
+      {
+        "gateId": "G10",
+        "gateType": "BUF",
+        "gateDelayPs": 11.14,
+        "wireDelayPs": 0.01,
+        "transitionTimePs": 3.66,
+        "arrivalTimePs": 54.56
+      },
+      {
+        "gateId": "G11",
+        "gateType": "AND2",
+        "gateDelayPs": 17.61,
+        "wireDelayPs": 0.28,
+        "transitionTimePs": 24.88,
+        "arrivalTimePs": 44.87
+      },
+      {
+        "gateId": "G13",
+        "gateType": "OR2",
+        "gateDelayPs": 13.74,
+        "wireDelayPs": 0.06,
+        "transitionTimePs": 12.07,
+        "arrivalTimePs": 58.67
+      },
+      {
+        "gateId": "G14",
+        "gateType": "BUF",
+        "gateDelayPs": 11.14,
+        "wireDelayPs": 0.01,
+        "transitionTimePs": 3.66,
+        "arrivalTimePs": 69.82
+      }
+    ],
+    "setupViolations": [],
+    "holdViolations": [],
+    "maxTransitionPs": 52.91
+  },
+  "power": {
+    "switchingFrequencyGhz": 0.2,
+    "supplyVoltageV": 1,
+    "estimatedDynamicPowerMw": 0.004,
+    "estimatedStaticPowerMw": 0.00009,
+    "totalEstimatedPowerMw": 0.0041,
+    "blockPower": [
+      {
+        "gateId": "G1",
+        "gateType": "XOR2",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 23.79,
+        "dynamicPowerMw": 0.00119,
+        "staticPowerMw": 0.000018
+      },
+      {
+        "gateId": "G2",
+        "gateType": "BUF",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 2.98,
+        "dynamicPowerMw": 0.00015,
+        "staticPowerMw": 0.000006
+      },
+      {
+        "gateId": "G3",
+        "gateType": "AND2",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 12.66,
+        "dynamicPowerMw": 0.00063,
+        "staticPowerMw": 0.000009
+      },
+      {
+        "gateId": "G4",
+        "gateType": "BUF",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 2.98,
+        "dynamicPowerMw": 0.00015,
+        "staticPowerMw": 0.000006
+      },
+      {
+        "gateId": "G9",
+        "gateType": "XOR2",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 12.29,
+        "dynamicPowerMw": 0.00061,
+        "staticPowerMw": 0.000018
+      },
+      {
+        "gateId": "G10",
+        "gateType": "BUF",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 2.98,
+        "dynamicPowerMw": 0.00015,
+        "staticPowerMw": 0.000006
+      },
+      {
+        "gateId": "G11",
+        "gateType": "AND2",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 11.589,
+        "dynamicPowerMw": 0.00058,
+        "staticPowerMw": 0.000009
+      },
+      {
+        "gateId": "G13",
+        "gateType": "OR2",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 6.92,
+        "dynamicPowerMw": 0.00035,
+        "staticPowerMw": 0.000009
+      },
+      {
+        "gateId": "G14",
+        "gateType": "BUF",
+        "switchingActivity": 0.25,
+        "effectiveCapacitanceFf": 2.98,
+        "dynamicPowerMw": 0.00015,
+        "staticPowerMw": 0.000006
+      }
+    ]
+  },
+  "signalIntegrity": {
+    "crosstalkWarnings": [],
+    "siViolations": [],
+    "maxCrosstalkMv": 119
+  },
+  "areaUm2": 351,
+  "maxWireLengthUm": 52.5,
+  "maxFanout": 15,
+  "constraints": {
+    "timing": {
+      "clockPeriodPs": 5000,
+      "maxDelayPs": 4000
+    },
+    "power": {
+      "maxDynamicPowerMw": 5,
+      "supplyVoltageV": 1
+    },
+    "physical": {
+      "maxAreaUm2": 600
+    }
+  },
+  "constraintResults": [
+    {
+      "category": "timing",
+      "name": "max_delay",
+      "limit": 4000,
+      "actual": 69.82,
+      "unit": "ps",
+      "passed": true,
+      "severity": "info"
+    },
+    {
+      "category": "power",
+      "name": "max_dynamic_power",
+      "limit": 5,
+      "actual": 0.004,
+      "unit": "mW",
+      "passed": true,
+      "severity": "info"
+    },
+    {
+      "category": "physical",
+      "name": "max_area",
+      "limit": 600,
+      "actual": 351,
+      "unit": "um2",
+      "passed": true,
+      "severity": "info"
+    }
+  ],
+  "hasCriticalViolations": false
+}

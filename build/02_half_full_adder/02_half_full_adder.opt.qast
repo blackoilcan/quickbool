@@ -1,0 +1,2162 @@
+{
+  "format": "QuickBOOL-AST",
+  "version": "1.0",
+  "generatedBy": "stage2-ast-optimizer",
+  "timestamp": "2026-11-26T18:19:17.394Z",
+  "sourceFile": "examples/02_half_full_adder.qbool",
+  "signals": [
+    {
+      "name": "A",
+      "kind": "input",
+      "width": 1,
+      "location": {
+        "line": 2,
+        "column": 7,
+        "endLine": 2,
+        "endColumn": 8
+      }
+    },
+    {
+      "name": "B",
+      "kind": "input",
+      "width": 1,
+      "location": {
+        "line": 2,
+        "column": 10,
+        "endLine": 2,
+        "endColumn": 11
+      }
+    },
+    {
+      "name": "CIN",
+      "kind": "input",
+      "width": 1,
+      "location": {
+        "line": 2,
+        "column": 13,
+        "endLine": 2,
+        "endColumn": 16
+      }
+    },
+    {
+      "name": "HA_SUM",
+      "kind": "output",
+      "width": 1,
+      "location": {
+        "line": 3,
+        "column": 8,
+        "endLine": 3,
+        "endColumn": 14
+      }
+    },
+    {
+      "name": "HA_CARRY",
+      "kind": "output",
+      "width": 1,
+      "location": {
+        "line": 3,
+        "column": 16,
+        "endLine": 3,
+        "endColumn": 24
+      }
+    },
+    {
+      "name": "FA_SUM",
+      "kind": "output",
+      "width": 1,
+      "location": {
+        "line": 3,
+        "column": 26,
+        "endLine": 3,
+        "endColumn": 32
+      }
+    },
+    {
+      "name": "FA_COUT",
+      "kind": "output",
+      "width": 1,
+      "location": {
+        "line": 3,
+        "column": 34,
+        "endLine": 3,
+        "endColumn": 41
+      }
+    },
+    {
+      "name": "S1",
+      "kind": "wire",
+      "width": 1,
+      "location": {
+        "line": 16,
+        "column": 6,
+        "endLine": 16,
+        "endColumn": 8
+      }
+    },
+    {
+      "name": "C1",
+      "kind": "wire",
+      "width": 1,
+      "location": {
+        "line": 16,
+        "column": 10,
+        "endLine": 16,
+        "endColumn": 12
+      }
+    },
+    {
+      "name": "C2",
+      "kind": "wire",
+      "width": 1,
+      "location": {
+        "line": 16,
+        "column": 14,
+        "endLine": 16,
+        "endColumn": 16
+      }
+    }
+  ],
+  "memories": [],
+  "capacitors": [],
+  "functions": [
+    {
+      "name": "XOR2",
+      "params": [
+        {
+          "name": "X",
+          "width": 1
+        },
+        {
+          "name": "Y",
+          "width": 1
+        }
+      ],
+      "returnWidth": 1,
+      "body": [
+        {
+          "type": "ReturnStatement",
+          "expression": {
+            "type": "BinaryExpression",
+            "operator": "XOR",
+            "left": {
+              "type": "Identifier",
+              "name": "X",
+              "location": {
+                "line": 6,
+                "column": 10,
+                "endLine": 6,
+                "endColumn": 11
+              }
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "Y",
+              "location": {
+                "line": 6,
+                "column": 14,
+                "endLine": 6,
+                "endColumn": 15
+              }
+            },
+            "location": {
+              "line": 6,
+              "column": 12,
+              "endLine": 6,
+              "endColumn": 13
+            }
+          },
+          "location": {
+            "line": 6,
+            "column": 3,
+            "endLine": 6,
+            "endColumn": 9
+          }
+        }
+      ],
+      "location": {
+        "line": 5,
+        "column": 1,
+        "endLine": 5,
+        "endColumn": 9
+      }
+    },
+    {
+      "name": "AND2",
+      "params": [
+        {
+          "name": "X",
+          "width": 1
+        },
+        {
+          "name": "Y",
+          "width": 1
+        }
+      ],
+      "returnWidth": 1,
+      "body": [
+        {
+          "type": "ReturnStatement",
+          "expression": {
+            "type": "BinaryExpression",
+            "operator": "AND",
+            "left": {
+              "type": "Identifier",
+              "name": "X",
+              "location": {
+                "line": 10,
+                "column": 10,
+                "endLine": 10,
+                "endColumn": 11
+              }
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "Y",
+              "location": {
+                "line": 10,
+                "column": 14,
+                "endLine": 10,
+                "endColumn": 15
+              }
+            },
+            "location": {
+              "line": 10,
+              "column": 12,
+              "endLine": 10,
+              "endColumn": 13
+            }
+          },
+          "location": {
+            "line": 10,
+            "column": 3,
+            "endLine": 10,
+            "endColumn": 9
+          }
+        }
+      ],
+      "location": {
+        "line": 9,
+        "column": 1,
+        "endLine": 9,
+        "endColumn": 9
+      }
+    }
+  ],
+  "modules": [],
+  "statements": [
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "HA_SUM"
+      },
+      "expression": {
+        "type": "FunctionCall",
+        "name": "XOR2",
+        "args": [
+          {
+            "type": "Identifier",
+            "name": "A",
+            "location": {
+              "line": 13,
+              "column": 17,
+              "endLine": 13,
+              "endColumn": 18
+            }
+          },
+          {
+            "type": "Identifier",
+            "name": "B",
+            "location": {
+              "line": 13,
+              "column": 20,
+              "endLine": 13,
+              "endColumn": 21
+            }
+          }
+        ],
+        "location": {
+          "line": 13,
+          "column": 12,
+          "endLine": 13,
+          "endColumn": 16
+        }
+      },
+      "location": {
+        "line": 13,
+        "column": 1,
+        "endLine": 13,
+        "endColumn": 7
+      }
+    },
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "HA_CARRY"
+      },
+      "expression": {
+        "type": "FunctionCall",
+        "name": "AND2",
+        "args": [
+          {
+            "type": "Identifier",
+            "name": "A",
+            "location": {
+              "line": 14,
+              "column": 17,
+              "endLine": 14,
+              "endColumn": 18
+            }
+          },
+          {
+            "type": "Identifier",
+            "name": "B",
+            "location": {
+              "line": 14,
+              "column": 20,
+              "endLine": 14,
+              "endColumn": 21
+            }
+          }
+        ],
+        "location": {
+          "line": 14,
+          "column": 12,
+          "endLine": 14,
+          "endColumn": 16
+        }
+      },
+      "location": {
+        "line": 14,
+        "column": 1,
+        "endLine": 14,
+        "endColumn": 9
+      }
+    },
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "S1"
+      },
+      "expression": {
+        "type": "FunctionCall",
+        "name": "XOR2",
+        "args": [
+          {
+            "type": "Identifier",
+            "name": "A",
+            "location": {
+              "line": 17,
+              "column": 16,
+              "endLine": 17,
+              "endColumn": 17
+            }
+          },
+          {
+            "type": "Identifier",
+            "name": "B",
+            "location": {
+              "line": 17,
+              "column": 19,
+              "endLine": 17,
+              "endColumn": 20
+            }
+          }
+        ],
+        "location": {
+          "line": 17,
+          "column": 11,
+          "endLine": 17,
+          "endColumn": 15
+        }
+      },
+      "location": {
+        "line": 17,
+        "column": 1,
+        "endLine": 17,
+        "endColumn": 3
+      }
+    },
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "C1"
+      },
+      "expression": {
+        "type": "FunctionCall",
+        "name": "AND2",
+        "args": [
+          {
+            "type": "Identifier",
+            "name": "A",
+            "location": {
+              "line": 18,
+              "column": 16,
+              "endLine": 18,
+              "endColumn": 17
+            }
+          },
+          {
+            "type": "Identifier",
+            "name": "B",
+            "location": {
+              "line": 18,
+              "column": 19,
+              "endLine": 18,
+              "endColumn": 20
+            }
+          }
+        ],
+        "location": {
+          "line": 18,
+          "column": 11,
+          "endLine": 18,
+          "endColumn": 15
+        }
+      },
+      "location": {
+        "line": 18,
+        "column": 1,
+        "endLine": 18,
+        "endColumn": 3
+      }
+    },
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "FA_SUM"
+      },
+      "expression": {
+        "type": "FunctionCall",
+        "name": "XOR2",
+        "args": [
+          {
+            "type": "Identifier",
+            "name": "S1",
+            "location": {
+              "line": 19,
+              "column": 16,
+              "endLine": 19,
+              "endColumn": 18
+            }
+          },
+          {
+            "type": "Identifier",
+            "name": "CIN",
+            "location": {
+              "line": 19,
+              "column": 20,
+              "endLine": 19,
+              "endColumn": 23
+            }
+          }
+        ],
+        "location": {
+          "line": 19,
+          "column": 11,
+          "endLine": 19,
+          "endColumn": 15
+        }
+      },
+      "location": {
+        "line": 19,
+        "column": 1,
+        "endLine": 19,
+        "endColumn": 7
+      }
+    },
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "C2"
+      },
+      "expression": {
+        "type": "FunctionCall",
+        "name": "AND2",
+        "args": [
+          {
+            "type": "Identifier",
+            "name": "S1",
+            "location": {
+              "line": 20,
+              "column": 16,
+              "endLine": 20,
+              "endColumn": 18
+            }
+          },
+          {
+            "type": "Identifier",
+            "name": "CIN",
+            "location": {
+              "line": 20,
+              "column": 20,
+              "endLine": 20,
+              "endColumn": 23
+            }
+          }
+        ],
+        "location": {
+          "line": 20,
+          "column": 11,
+          "endLine": 20,
+          "endColumn": 15
+        }
+      },
+      "location": {
+        "line": 20,
+        "column": 1,
+        "endLine": 20,
+        "endColumn": 3
+      }
+    },
+    {
+      "type": "Assignment",
+      "nonBlocking": false,
+      "target": {
+        "type": "SignalTarget",
+        "name": "FA_COUT"
+      },
+      "expression": {
+        "type": "BinaryExpression",
+        "operator": "OR",
+        "left": {
+          "type": "Identifier",
+          "name": "C1",
+          "location": {
+            "line": 21,
+            "column": 11,
+            "endLine": 21,
+            "endColumn": 13
+          }
+        },
+        "right": {
+          "type": "Identifier",
+          "name": "C2",
+          "location": {
+            "line": 21,
+            "column": 16,
+            "endLine": 21,
+            "endColumn": 18
+          }
+        },
+        "location": {
+          "line": 21,
+          "column": 14,
+          "endLine": 21,
+          "endColumn": 15
+        }
+      },
+      "location": {
+        "line": 21,
+        "column": 1,
+        "endLine": 21,
+        "endColumn": 8
+      }
+    }
+  ],
+  "constraints": {
+    "timing": {
+      "clockPeriodPs": 5000,
+      "maxDelayPs": 4000
+    },
+    "power": {
+      "maxDynamicPowerMw": 5,
+      "supplyVoltageV": 1
+    },
+    "physical": {
+      "maxAreaUm2": 600
+    }
+  },
+  "tokens": [
+    {
+      "kind": "KEYWORD",
+      "value": "input",
+      "location": {
+        "line": 2,
+        "column": 1,
+        "endLine": 2,
+        "endColumn": 6
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "A",
+      "location": {
+        "line": 2,
+        "column": 7,
+        "endLine": 2,
+        "endColumn": 8
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 2,
+        "column": 8,
+        "endLine": 2,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "B",
+      "location": {
+        "line": 2,
+        "column": 10,
+        "endLine": 2,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 2,
+        "column": 11,
+        "endLine": 2,
+        "endColumn": 12
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "CIN",
+      "location": {
+        "line": 2,
+        "column": 13,
+        "endLine": 2,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 2,
+        "column": 16,
+        "endLine": 2,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 2,
+        "column": 18,
+        "endLine": 2,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 2,
+        "column": 21,
+        "endLine": 2,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "output",
+      "location": {
+        "line": 3,
+        "column": 1,
+        "endLine": 3,
+        "endColumn": 7
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "HA_SUM",
+      "location": {
+        "line": 3,
+        "column": 8,
+        "endLine": 3,
+        "endColumn": 14
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 3,
+        "column": 14,
+        "endLine": 3,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "HA_CARRY",
+      "location": {
+        "line": 3,
+        "column": 16,
+        "endLine": 3,
+        "endColumn": 24
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 3,
+        "column": 24,
+        "endLine": 3,
+        "endColumn": 25
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "FA_SUM",
+      "location": {
+        "line": 3,
+        "column": 26,
+        "endLine": 3,
+        "endColumn": 32
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 3,
+        "column": 32,
+        "endLine": 3,
+        "endColumn": 33
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "FA_COUT",
+      "location": {
+        "line": 3,
+        "column": 34,
+        "endLine": 3,
+        "endColumn": 41
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 3,
+        "column": 41,
+        "endLine": 3,
+        "endColumn": 42
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 3,
+        "column": 43,
+        "endLine": 3,
+        "endColumn": 46
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 3,
+        "column": 46,
+        "endLine": 3,
+        "endColumn": 47
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "function",
+      "location": {
+        "line": 5,
+        "column": 1,
+        "endLine": 5,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "XOR2",
+      "location": {
+        "line": 5,
+        "column": 10,
+        "endLine": 5,
+        "endColumn": 14
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 5,
+        "column": 14,
+        "endLine": 5,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "X",
+      "location": {
+        "line": 5,
+        "column": 15,
+        "endLine": 5,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 5,
+        "column": 16,
+        "endLine": 5,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 5,
+        "column": 18,
+        "endLine": 5,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 5,
+        "column": 21,
+        "endLine": 5,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "Y",
+      "location": {
+        "line": 5,
+        "column": 23,
+        "endLine": 5,
+        "endColumn": 24
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 5,
+        "column": 24,
+        "endLine": 5,
+        "endColumn": 25
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 5,
+        "column": 26,
+        "endLine": 5,
+        "endColumn": 29
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 5,
+        "column": 29,
+        "endLine": 5,
+        "endColumn": 30
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 5,
+        "column": 30,
+        "endLine": 5,
+        "endColumn": 31
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 5,
+        "column": 32,
+        "endLine": 5,
+        "endColumn": 35
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "{",
+      "location": {
+        "line": 5,
+        "column": 36,
+        "endLine": 5,
+        "endColumn": 37
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "return",
+      "location": {
+        "line": 6,
+        "column": 3,
+        "endLine": 6,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "X",
+      "location": {
+        "line": 6,
+        "column": 10,
+        "endLine": 6,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "^",
+      "location": {
+        "line": 6,
+        "column": 12,
+        "endLine": 6,
+        "endColumn": 13
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "Y",
+      "location": {
+        "line": 6,
+        "column": 14,
+        "endLine": 6,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 6,
+        "column": 15,
+        "endLine": 6,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "}",
+      "location": {
+        "line": 7,
+        "column": 1,
+        "endLine": 7,
+        "endColumn": 2
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "function",
+      "location": {
+        "line": 9,
+        "column": 1,
+        "endLine": 9,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "AND2",
+      "location": {
+        "line": 9,
+        "column": 10,
+        "endLine": 9,
+        "endColumn": 14
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 9,
+        "column": 14,
+        "endLine": 9,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "X",
+      "location": {
+        "line": 9,
+        "column": 15,
+        "endLine": 9,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 9,
+        "column": 16,
+        "endLine": 9,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 9,
+        "column": 18,
+        "endLine": 9,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 9,
+        "column": 21,
+        "endLine": 9,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "Y",
+      "location": {
+        "line": 9,
+        "column": 23,
+        "endLine": 9,
+        "endColumn": 24
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 9,
+        "column": 24,
+        "endLine": 9,
+        "endColumn": 25
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 9,
+        "column": 26,
+        "endLine": 9,
+        "endColumn": 29
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 9,
+        "column": 29,
+        "endLine": 9,
+        "endColumn": 30
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ":",
+      "location": {
+        "line": 9,
+        "column": 30,
+        "endLine": 9,
+        "endColumn": 31
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "bit",
+      "location": {
+        "line": 9,
+        "column": 32,
+        "endLine": 9,
+        "endColumn": 35
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "{",
+      "location": {
+        "line": 9,
+        "column": 36,
+        "endLine": 9,
+        "endColumn": 37
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "return",
+      "location": {
+        "line": 10,
+        "column": 3,
+        "endLine": 10,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "X",
+      "location": {
+        "line": 10,
+        "column": 10,
+        "endLine": 10,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "&",
+      "location": {
+        "line": 10,
+        "column": 12,
+        "endLine": 10,
+        "endColumn": 13
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "Y",
+      "location": {
+        "line": 10,
+        "column": 14,
+        "endLine": 10,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 10,
+        "column": 15,
+        "endLine": 10,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "}",
+      "location": {
+        "line": 11,
+        "column": 1,
+        "endLine": 11,
+        "endColumn": 2
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "HA_SUM",
+      "location": {
+        "line": 13,
+        "column": 1,
+        "endLine": 13,
+        "endColumn": 7
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 13,
+        "column": 10,
+        "endLine": 13,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "XOR2",
+      "location": {
+        "line": 13,
+        "column": 12,
+        "endLine": 13,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 13,
+        "column": 16,
+        "endLine": 13,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "A",
+      "location": {
+        "line": 13,
+        "column": 17,
+        "endLine": 13,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 13,
+        "column": 18,
+        "endLine": 13,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "B",
+      "location": {
+        "line": 13,
+        "column": 20,
+        "endLine": 13,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 13,
+        "column": 21,
+        "endLine": 13,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 13,
+        "column": 22,
+        "endLine": 13,
+        "endColumn": 23
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "HA_CARRY",
+      "location": {
+        "line": 14,
+        "column": 1,
+        "endLine": 14,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 14,
+        "column": 10,
+        "endLine": 14,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "AND2",
+      "location": {
+        "line": 14,
+        "column": 12,
+        "endLine": 14,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 14,
+        "column": 16,
+        "endLine": 14,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "A",
+      "location": {
+        "line": 14,
+        "column": 17,
+        "endLine": 14,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 14,
+        "column": 18,
+        "endLine": 14,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "B",
+      "location": {
+        "line": 14,
+        "column": 20,
+        "endLine": 14,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 14,
+        "column": 21,
+        "endLine": 14,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 14,
+        "column": 22,
+        "endLine": 14,
+        "endColumn": 23
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "wire",
+      "location": {
+        "line": 16,
+        "column": 1,
+        "endLine": 16,
+        "endColumn": 5
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "S1",
+      "location": {
+        "line": 16,
+        "column": 6,
+        "endLine": 16,
+        "endColumn": 8
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 16,
+        "column": 8,
+        "endLine": 16,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "C1",
+      "location": {
+        "line": 16,
+        "column": 10,
+        "endLine": 16,
+        "endColumn": 12
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 16,
+        "column": 12,
+        "endLine": 16,
+        "endColumn": 13
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "C2",
+      "location": {
+        "line": 16,
+        "column": 14,
+        "endLine": 16,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 16,
+        "column": 16,
+        "endLine": 16,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "S1",
+      "location": {
+        "line": 17,
+        "column": 1,
+        "endLine": 17,
+        "endColumn": 3
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 17,
+        "column": 9,
+        "endLine": 17,
+        "endColumn": 10
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "XOR2",
+      "location": {
+        "line": 17,
+        "column": 11,
+        "endLine": 17,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 17,
+        "column": 15,
+        "endLine": 17,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "A",
+      "location": {
+        "line": 17,
+        "column": 16,
+        "endLine": 17,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 17,
+        "column": 17,
+        "endLine": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "B",
+      "location": {
+        "line": 17,
+        "column": 19,
+        "endLine": 17,
+        "endColumn": 20
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 17,
+        "column": 20,
+        "endLine": 17,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 17,
+        "column": 21,
+        "endLine": 17,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "C1",
+      "location": {
+        "line": 18,
+        "column": 1,
+        "endLine": 18,
+        "endColumn": 3
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 18,
+        "column": 9,
+        "endLine": 18,
+        "endColumn": 10
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "AND2",
+      "location": {
+        "line": 18,
+        "column": 11,
+        "endLine": 18,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 18,
+        "column": 15,
+        "endLine": 18,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "A",
+      "location": {
+        "line": 18,
+        "column": 16,
+        "endLine": 18,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 18,
+        "column": 17,
+        "endLine": 18,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "B",
+      "location": {
+        "line": 18,
+        "column": 19,
+        "endLine": 18,
+        "endColumn": 20
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 18,
+        "column": 20,
+        "endLine": 18,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 18,
+        "column": 21,
+        "endLine": 18,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "FA_SUM",
+      "location": {
+        "line": 19,
+        "column": 1,
+        "endLine": 19,
+        "endColumn": 7
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 19,
+        "column": 9,
+        "endLine": 19,
+        "endColumn": 10
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "XOR2",
+      "location": {
+        "line": 19,
+        "column": 11,
+        "endLine": 19,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 19,
+        "column": 15,
+        "endLine": 19,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "S1",
+      "location": {
+        "line": 19,
+        "column": 16,
+        "endLine": 19,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 19,
+        "column": 18,
+        "endLine": 19,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "CIN",
+      "location": {
+        "line": 19,
+        "column": 20,
+        "endLine": 19,
+        "endColumn": 23
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 19,
+        "column": 23,
+        "endLine": 19,
+        "endColumn": 24
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 19,
+        "column": 24,
+        "endLine": 19,
+        "endColumn": 25
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "C2",
+      "location": {
+        "line": 20,
+        "column": 1,
+        "endLine": 20,
+        "endColumn": 3
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 20,
+        "column": 9,
+        "endLine": 20,
+        "endColumn": 10
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "AND2",
+      "location": {
+        "line": 20,
+        "column": 11,
+        "endLine": 20,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "(",
+      "location": {
+        "line": 20,
+        "column": 15,
+        "endLine": 20,
+        "endColumn": 16
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "S1",
+      "location": {
+        "line": 20,
+        "column": 16,
+        "endLine": 20,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ",",
+      "location": {
+        "line": 20,
+        "column": 18,
+        "endLine": 20,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "CIN",
+      "location": {
+        "line": 20,
+        "column": 20,
+        "endLine": 20,
+        "endColumn": 23
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ")",
+      "location": {
+        "line": 20,
+        "column": 23,
+        "endLine": 20,
+        "endColumn": 24
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 20,
+        "column": 24,
+        "endLine": 20,
+        "endColumn": 25
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "FA_COUT",
+      "location": {
+        "line": 21,
+        "column": 1,
+        "endLine": 21,
+        "endColumn": 8
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 21,
+        "column": 9,
+        "endLine": 21,
+        "endColumn": 10
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "C1",
+      "location": {
+        "line": 21,
+        "column": 11,
+        "endLine": 21,
+        "endColumn": 13
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "|",
+      "location": {
+        "line": 21,
+        "column": 14,
+        "endLine": 21,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "C2",
+      "location": {
+        "line": 21,
+        "column": 16,
+        "endLine": 21,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 21,
+        "column": 18,
+        "endLine": 21,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "timing",
+      "location": {
+        "line": 23,
+        "column": 1,
+        "endLine": 23,
+        "endColumn": 7
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "{",
+      "location": {
+        "line": 23,
+        "column": 8,
+        "endLine": 23,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "clock_period",
+      "location": {
+        "line": 24,
+        "column": 3,
+        "endLine": 24,
+        "endColumn": 15
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 24,
+        "column": 16,
+        "endLine": 24,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "UNIT_LITERAL",
+      "value": "5ns",
+      "location": {
+        "line": 24,
+        "column": 18,
+        "endLine": 24,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 24,
+        "column": 21,
+        "endLine": 24,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "max_delay",
+      "location": {
+        "line": 25,
+        "column": 3,
+        "endLine": 25,
+        "endColumn": 12
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 25,
+        "column": 13,
+        "endLine": 25,
+        "endColumn": 14
+      }
+    },
+    {
+      "kind": "UNIT_LITERAL",
+      "value": "4ns",
+      "location": {
+        "line": 25,
+        "column": 15,
+        "endLine": 25,
+        "endColumn": 18
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 25,
+        "column": 18,
+        "endLine": 25,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "}",
+      "location": {
+        "line": 26,
+        "column": 1,
+        "endLine": 26,
+        "endColumn": 2
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "power",
+      "location": {
+        "line": 27,
+        "column": 1,
+        "endLine": 27,
+        "endColumn": 6
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "{",
+      "location": {
+        "line": 27,
+        "column": 7,
+        "endLine": 27,
+        "endColumn": 8
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "supply_voltage",
+      "location": {
+        "line": 28,
+        "column": 3,
+        "endLine": 28,
+        "endColumn": 17
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 28,
+        "column": 18,
+        "endLine": 28,
+        "endColumn": 19
+      }
+    },
+    {
+      "kind": "UNIT_LITERAL",
+      "value": "1.0V",
+      "location": {
+        "line": 28,
+        "column": 20,
+        "endLine": 28,
+        "endColumn": 24
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 28,
+        "column": 24,
+        "endLine": 28,
+        "endColumn": 25
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "max_dynamic_power",
+      "location": {
+        "line": 29,
+        "column": 3,
+        "endLine": 29,
+        "endColumn": 20
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 29,
+        "column": 21,
+        "endLine": 29,
+        "endColumn": 22
+      }
+    },
+    {
+      "kind": "UNIT_LITERAL",
+      "value": "5mW",
+      "location": {
+        "line": 29,
+        "column": 23,
+        "endLine": 29,
+        "endColumn": 26
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 29,
+        "column": 26,
+        "endLine": 29,
+        "endColumn": 27
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "}",
+      "location": {
+        "line": 30,
+        "column": 1,
+        "endLine": 30,
+        "endColumn": 2
+      }
+    },
+    {
+      "kind": "KEYWORD",
+      "value": "physical",
+      "location": {
+        "line": 31,
+        "column": 1,
+        "endLine": 31,
+        "endColumn": 9
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "{",
+      "location": {
+        "line": 31,
+        "column": 10,
+        "endLine": 31,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "IDENT",
+      "value": "max_area",
+      "location": {
+        "line": 32,
+        "column": 3,
+        "endLine": 32,
+        "endColumn": 11
+      }
+    },
+    {
+      "kind": "OPERATOR",
+      "value": "=",
+      "location": {
+        "line": 32,
+        "column": 12,
+        "endLine": 32,
+        "endColumn": 13
+      }
+    },
+    {
+      "kind": "UNIT_LITERAL",
+      "value": "600um2",
+      "location": {
+        "line": 32,
+        "column": 14,
+        "endLine": 32,
+        "endColumn": 20
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": ";",
+      "location": {
+        "line": 32,
+        "column": 20,
+        "endLine": 32,
+        "endColumn": 21
+      }
+    },
+    {
+      "kind": "PUNCT",
+      "value": "}",
+      "location": {
+        "line": 33,
+        "column": 1,
+        "endLine": 33,
+        "endColumn": 2
+      }
+    }
+  ],
+  "diagnostics": [],
+  "optimizationReport": {
+    "originalExpressionCount": 7,
+    "optimizedExpressionCount": 7,
+    "eliminatedNodes": 0,
+    "commonSubexpressionsDetected": 0,
+    "estimatedDepthReduction": 0,
+    "passesApplied": [
+      "constant_propagation",
+      "constant_folding",
+      "boolean_identity_elimination",
+      "double_negation_elimination",
+      "de_morgan_normalization",
+      "quine_mccluskey_minimization",
+      "common_subexpression_detection",
+      "dead_signal_elimination"
+    ],
+    "simplifiedTargets": []
+  }
+}

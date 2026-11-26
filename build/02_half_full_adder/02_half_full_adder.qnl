@@ -1,0 +1,346 @@
+{
+  "format": "QuickBOOL-Netlist",
+  "version": "1.0",
+  "generatedBy": "stage3-netlist-gen",
+  "timestamp": "2026-11-26T18:19:17.408Z",
+  "sourceFile": "examples/02_half_full_adder.qbool",
+  "topModule": "TOP",
+  "inputs": [
+    {
+      "name": "A",
+      "width": 1,
+      "bits": [
+        "A"
+      ]
+    },
+    {
+      "name": "B",
+      "width": 1,
+      "bits": [
+        "B"
+      ]
+    },
+    {
+      "name": "CIN",
+      "width": 1,
+      "bits": [
+        "CIN"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "HA_SUM",
+      "width": 1,
+      "bits": [
+        "HA_SUM"
+      ]
+    },
+    {
+      "name": "HA_CARRY",
+      "width": 1,
+      "bits": [
+        "HA_CARRY"
+      ]
+    },
+    {
+      "name": "FA_SUM",
+      "width": 1,
+      "bits": [
+        "FA_SUM"
+      ]
+    },
+    {
+      "name": "FA_COUT",
+      "width": 1,
+      "bits": [
+        "FA_COUT"
+      ]
+    }
+  ],
+  "clocks": [],
+  "nets": [
+    {
+      "name": "N1",
+      "driver": "G1",
+      "sinks": [
+        "G2"
+      ]
+    },
+    {
+      "name": "A",
+      "driver": null,
+      "sinks": [
+        "G1",
+        "G3",
+        "G5",
+        "G7"
+      ]
+    },
+    {
+      "name": "B",
+      "driver": null,
+      "sinks": [
+        "G1",
+        "G3",
+        "G5",
+        "G7"
+      ]
+    },
+    {
+      "name": "HA_SUM",
+      "driver": "G2",
+      "sinks": []
+    },
+    {
+      "name": "N2",
+      "driver": "G3",
+      "sinks": [
+        "G4"
+      ]
+    },
+    {
+      "name": "HA_CARRY",
+      "driver": "G4",
+      "sinks": []
+    },
+    {
+      "name": "N3",
+      "driver": "G5",
+      "sinks": [
+        "G6"
+      ]
+    },
+    {
+      "name": "S1",
+      "driver": "G6",
+      "sinks": [
+        "G9",
+        "G11"
+      ]
+    },
+    {
+      "name": "N4",
+      "driver": "G7",
+      "sinks": [
+        "G8"
+      ]
+    },
+    {
+      "name": "C1",
+      "driver": "G8",
+      "sinks": [
+        "G13"
+      ]
+    },
+    {
+      "name": "N5",
+      "driver": "G9",
+      "sinks": [
+        "G10"
+      ]
+    },
+    {
+      "name": "CIN",
+      "driver": null,
+      "sinks": [
+        "G9",
+        "G11"
+      ]
+    },
+    {
+      "name": "FA_SUM",
+      "driver": "G10",
+      "sinks": []
+    },
+    {
+      "name": "N6",
+      "driver": "G11",
+      "sinks": [
+        "G12"
+      ]
+    },
+    {
+      "name": "C2",
+      "driver": "G12",
+      "sinks": [
+        "G13"
+      ]
+    },
+    {
+      "name": "N7",
+      "driver": "G13",
+      "sinks": [
+        "G14"
+      ]
+    },
+    {
+      "name": "FA_COUT",
+      "driver": "G14",
+      "sinks": []
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "type": "XOR2",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "N1"
+      ]
+    },
+    {
+      "id": "G2",
+      "type": "BUF",
+      "inputs": [
+        "N1"
+      ],
+      "outputs": [
+        "HA_SUM"
+      ]
+    },
+    {
+      "id": "G3",
+      "type": "AND2",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "N2"
+      ]
+    },
+    {
+      "id": "G4",
+      "type": "BUF",
+      "inputs": [
+        "N2"
+      ],
+      "outputs": [
+        "HA_CARRY"
+      ]
+    },
+    {
+      "id": "G5",
+      "type": "XOR2",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "N3"
+      ]
+    },
+    {
+      "id": "G6",
+      "type": "BUF",
+      "inputs": [
+        "N3"
+      ],
+      "outputs": [
+        "S1"
+      ]
+    },
+    {
+      "id": "G7",
+      "type": "AND2",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "N4"
+      ]
+    },
+    {
+      "id": "G8",
+      "type": "BUF",
+      "inputs": [
+        "N4"
+      ],
+      "outputs": [
+        "C1"
+      ]
+    },
+    {
+      "id": "G9",
+      "type": "XOR2",
+      "inputs": [
+        "S1",
+        "CIN"
+      ],
+      "outputs": [
+        "N5"
+      ]
+    },
+    {
+      "id": "G10",
+      "type": "BUF",
+      "inputs": [
+        "N5"
+      ],
+      "outputs": [
+        "FA_SUM"
+      ]
+    },
+    {
+      "id": "G11",
+      "type": "AND2",
+      "inputs": [
+        "S1",
+        "CIN"
+      ],
+      "outputs": [
+        "N6"
+      ]
+    },
+    {
+      "id": "G12",
+      "type": "BUF",
+      "inputs": [
+        "N6"
+      ],
+      "outputs": [
+        "C2"
+      ]
+    },
+    {
+      "id": "G13",
+      "type": "OR2",
+      "inputs": [
+        "C1",
+        "C2"
+      ],
+      "outputs": [
+        "N7"
+      ]
+    },
+    {
+      "id": "G14",
+      "type": "BUF",
+      "inputs": [
+        "N7"
+      ],
+      "outputs": [
+        "FA_COUT"
+      ]
+    }
+  ],
+  "capacitors": [],
+  "constraints": {
+    "timing": {
+      "clockPeriodPs": 5000,
+      "maxDelayPs": 4000
+    },
+    "power": {
+      "maxDynamicPowerMw": 5,
+      "supplyVoltageV": 1
+    },
+    "physical": {
+      "maxAreaUm2": 600
+    }
+  }
+}

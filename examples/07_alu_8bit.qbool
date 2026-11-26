@@ -1,0 +1,40 @@
+// Circuit 7: 8-bit Arithmetic Logic Unit (ALU)
+input A, B: bit[8];
+input MODE: bit[2];
+output RESULT: bit[8];
+output ZERO: bit;
+
+wire ADD_RES: bit[8];
+wire AND_RES: bit[8];
+wire XOR_RES: bit[8];
+wire OR_RES: bit[8];
+
+ADD_RES = A + B;
+AND_RES = A & B;
+XOR_RES = A ^ B;
+OR_RES  = A | B;
+
+switch (MODE) {
+  case 0:
+    RESULT = ADD_RES;
+  case 1:
+    RESULT = AND_RES;
+  case 2:
+    RESULT = XOR_RES;
+  case 3:
+    RESULT = OR_RES;
+}
+
+ZERO = (RESULT == 0);
+
+timing {
+  clock_period = 12ns;
+  max_delay = 10ns;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 15mW;
+}
+physical {
+  max_area = 6000um2;
+}

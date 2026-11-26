@@ -1,0 +1,4832 @@
+{
+  "format": "QuickBOOL-Layout",
+  "version": "1.0",
+  "generatedBy": "stage7-layout-router",
+  "timestamp": "2026-11-26T18:19:17.706Z",
+  "sourceFile": "examples/02_half_full_adder.qbool",
+  "dimensions": {
+    "widthUm": 26,
+    "heightUm": 13.5,
+    "areaUm2": 351
+  },
+  "layers": [
+    "DIFF",
+    "POLY",
+    "M1",
+    "M2"
+  ],
+  "powerRails": [
+    {
+      "net": "VDD",
+      "xUm": 0.5,
+      "yUm": 1,
+      "widthUm": 25,
+      "heightUm": 0.4,
+      "layer": "M1"
+    },
+    {
+      "net": "GND",
+      "xUm": 0.5,
+      "yUm": 6,
+      "widthUm": 25,
+      "heightUm": 0.4,
+      "layer": "M1"
+    },
+    {
+      "net": "VDD",
+      "xUm": 0.5,
+      "yUm": 7,
+      "widthUm": 25,
+      "heightUm": 0.4,
+      "layer": "M1"
+    },
+    {
+      "net": "GND",
+      "xUm": 0.5,
+      "yUm": 12,
+      "widthUm": 25,
+      "heightUm": 0.4,
+      "layer": "M1"
+    }
+  ],
+  "components": [
+    {
+      "id": "M1",
+      "gateGroupId": "G1",
+      "kind": "PMOS",
+      "xUm": 1.25,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "A",
+          "xUm": 1.5,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n1",
+          "xUm": 1.35,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 1.65,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "gateGroupId": "G1",
+      "kind": "PMOS",
+      "xUm": 2,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "B",
+          "xUm": 2.25,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n2",
+          "xUm": 2.1,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 2.4,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "gateGroupId": "G1",
+      "kind": "PMOS",
+      "xUm": 2.75,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "A",
+          "xUm": 3,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n3",
+          "xUm": 2.85,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 3.15,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "gateGroupId": "G1",
+      "kind": "PMOS",
+      "xUm": 3.5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "B",
+          "xUm": 3.75,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n3",
+          "xUm": 3.6,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 3.9,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "gateGroupId": "G1",
+      "kind": "PMOS",
+      "xUm": 4.25,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G1_n1",
+          "xUm": 4.5,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N1",
+          "xUm": 4.35,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G1_n3",
+          "xUm": 4.65,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "gateGroupId": "G1",
+      "kind": "PMOS",
+      "xUm": 5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G1_n2",
+          "xUm": 5.25,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N1",
+          "xUm": 5.1,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G1_n3",
+          "xUm": 5.4,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "gateGroupId": "G1",
+      "kind": "NMOS",
+      "xUm": 1.25,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "A",
+          "xUm": 1.5,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n1",
+          "xUm": 1.35,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 1.65,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "gateGroupId": "G1",
+      "kind": "NMOS",
+      "xUm": 2,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "B",
+          "xUm": 2.25,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n2",
+          "xUm": 2.1,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 2.4,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "gateGroupId": "G1",
+      "kind": "NMOS",
+      "xUm": 2.75,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "A",
+          "xUm": 3,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n5",
+          "xUm": 2.85,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 3.15,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "gateGroupId": "G1",
+      "kind": "NMOS",
+      "xUm": 3.5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "B",
+          "xUm": 3.75,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N1",
+          "xUm": 3.6,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G1_n5",
+          "xUm": 3.9,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "gateGroupId": "G1",
+      "kind": "NMOS",
+      "xUm": 4.25,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G1_n1",
+          "xUm": 4.5,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G1_n6",
+          "xUm": 4.35,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 4.65,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "gateGroupId": "G1",
+      "kind": "NMOS",
+      "xUm": 5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G1_n2",
+          "xUm": 5.25,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N1",
+          "xUm": 5.1,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G1_n6",
+          "xUm": 5.4,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "gateGroupId": "G2",
+      "kind": "PMOS",
+      "xUm": 6.75,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 7,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G2_n7",
+          "xUm": 6.85,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 7.15,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "gateGroupId": "G2",
+      "kind": "PMOS",
+      "xUm": 7.5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G2_n7",
+          "xUm": 7.75,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "HA_SUM",
+          "xUm": 7.6,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 7.9,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "gateGroupId": "G2",
+      "kind": "NMOS",
+      "xUm": 6.75,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 7,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G2_n7",
+          "xUm": 6.85,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 7.15,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "gateGroupId": "G2",
+      "kind": "NMOS",
+      "xUm": 7.5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G2_n7",
+          "xUm": 7.75,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "HA_SUM",
+          "xUm": 7.6,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 7.9,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "gateGroupId": "G3",
+      "kind": "PMOS",
+      "xUm": 9.25,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "A",
+          "xUm": 9.5,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G3_n8",
+          "xUm": 9.35,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 9.65,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "gateGroupId": "G3",
+      "kind": "PMOS",
+      "xUm": 10,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "B",
+          "xUm": 10.25,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G3_n8",
+          "xUm": 10.1,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 10.4,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "gateGroupId": "G3",
+      "kind": "PMOS",
+      "xUm": 10.75,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G3_n8",
+          "xUm": 11,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N2",
+          "xUm": 10.85,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 11.15,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "gateGroupId": "G3",
+      "kind": "NMOS",
+      "xUm": 9.25,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "B",
+          "xUm": 9.5,
+          "yUm": 5,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G3_n9",
+          "xUm": 9.35,
+          "yUm": 5,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 9.65,
+          "yUm": 5,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "gateGroupId": "G3",
+      "kind": "NMOS",
+      "xUm": 10,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "A",
+          "xUm": 10.25,
+          "yUm": 5,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G3_n8",
+          "xUm": 10.1,
+          "yUm": 5,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G3_n9",
+          "xUm": 10.4,
+          "yUm": 5,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M22",
+      "gateGroupId": "G3",
+      "kind": "NMOS",
+      "xUm": 10.75,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G3_n8",
+          "xUm": 11,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N2",
+          "xUm": 10.85,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 11.15,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M23",
+      "gateGroupId": "G4",
+      "kind": "PMOS",
+      "xUm": 12.5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N2",
+          "xUm": 12.75,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G4_n10",
+          "xUm": 12.6,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 12.9,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M25",
+      "gateGroupId": "G4",
+      "kind": "PMOS",
+      "xUm": 13.25,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G4_n10",
+          "xUm": 13.5,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "HA_CARRY",
+          "xUm": 13.35,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 13.65,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M24",
+      "gateGroupId": "G4",
+      "kind": "NMOS",
+      "xUm": 12.5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N2",
+          "xUm": 12.75,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G4_n10",
+          "xUm": 12.6,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 12.9,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M26",
+      "gateGroupId": "G4",
+      "kind": "NMOS",
+      "xUm": 13.25,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G4_n10",
+          "xUm": 13.5,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "HA_CARRY",
+          "xUm": 13.35,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 13.65,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M27",
+      "gateGroupId": "G9",
+      "kind": "PMOS",
+      "xUm": 15,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 15.25,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n11",
+          "xUm": 15.1,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 15.4,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M29",
+      "gateGroupId": "G9",
+      "kind": "PMOS",
+      "xUm": 15.75,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "CIN",
+          "xUm": 16,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n12",
+          "xUm": 15.85,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 16.15,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M31",
+      "gateGroupId": "G9",
+      "kind": "PMOS",
+      "xUm": 16.5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 16.75,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n13",
+          "xUm": 16.6,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 16.9,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M32",
+      "gateGroupId": "G9",
+      "kind": "PMOS",
+      "xUm": 17.25,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "CIN",
+          "xUm": 17.5,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n13",
+          "xUm": 17.35,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 17.65,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M33",
+      "gateGroupId": "G9",
+      "kind": "PMOS",
+      "xUm": 18,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G9_n11",
+          "xUm": 18.25,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N5",
+          "xUm": 18.1,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G9_n13",
+          "xUm": 18.4,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M34",
+      "gateGroupId": "G9",
+      "kind": "PMOS",
+      "xUm": 18.75,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G9_n12",
+          "xUm": 19,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N5",
+          "xUm": 18.85,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G9_n13",
+          "xUm": 19.15,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M28",
+      "gateGroupId": "G9",
+      "kind": "NMOS",
+      "xUm": 15,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 15.25,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n11",
+          "xUm": 15.1,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 15.4,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M30",
+      "gateGroupId": "G9",
+      "kind": "NMOS",
+      "xUm": 15.75,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "CIN",
+          "xUm": 16,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n12",
+          "xUm": 15.85,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 16.15,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M35",
+      "gateGroupId": "G9",
+      "kind": "NMOS",
+      "xUm": 16.5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 16.75,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n15",
+          "xUm": 16.6,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 16.9,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M36",
+      "gateGroupId": "G9",
+      "kind": "NMOS",
+      "xUm": 17.25,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "CIN",
+          "xUm": 17.5,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N5",
+          "xUm": 17.35,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G9_n15",
+          "xUm": 17.65,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M37",
+      "gateGroupId": "G9",
+      "kind": "NMOS",
+      "xUm": 18,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G9_n11",
+          "xUm": 18.25,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G9_n16",
+          "xUm": 18.1,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 18.4,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M38",
+      "gateGroupId": "G9",
+      "kind": "NMOS",
+      "xUm": 18.75,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G9_n12",
+          "xUm": 19,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N5",
+          "xUm": 18.85,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G9_n16",
+          "xUm": 19.15,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M39",
+      "gateGroupId": "G10",
+      "kind": "PMOS",
+      "xUm": 20.5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N5",
+          "xUm": 20.75,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G10_n17",
+          "xUm": 20.6,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 20.9,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M41",
+      "gateGroupId": "G10",
+      "kind": "PMOS",
+      "xUm": 21.25,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G10_n17",
+          "xUm": 21.5,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "FA_SUM",
+          "xUm": 21.35,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 21.65,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M40",
+      "gateGroupId": "G10",
+      "kind": "NMOS",
+      "xUm": 20.5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N5",
+          "xUm": 20.75,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G10_n17",
+          "xUm": 20.6,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 20.9,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M42",
+      "gateGroupId": "G10",
+      "kind": "NMOS",
+      "xUm": 21.25,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G10_n17",
+          "xUm": 21.5,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "FA_SUM",
+          "xUm": 21.35,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 21.65,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M43",
+      "gateGroupId": "G11",
+      "kind": "PMOS",
+      "xUm": 23,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 23.25,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G11_n18",
+          "xUm": 23.1,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 23.4,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M44",
+      "gateGroupId": "G11",
+      "kind": "PMOS",
+      "xUm": 23.75,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "CIN",
+          "xUm": 24,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G11_n18",
+          "xUm": 23.85,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 24.15,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M47",
+      "gateGroupId": "G11",
+      "kind": "PMOS",
+      "xUm": 24.5,
+      "yUm": 1.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G11_n18",
+          "xUm": 24.75,
+          "yUm": 2,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N6",
+          "xUm": 24.6,
+          "yUm": 2,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 24.9,
+          "yUm": 2,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M45",
+      "gateGroupId": "G11",
+      "kind": "NMOS",
+      "xUm": 23,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "CIN",
+          "xUm": 23.25,
+          "yUm": 5,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G11_n19",
+          "xUm": 23.1,
+          "yUm": 5,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 23.4,
+          "yUm": 5,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M46",
+      "gateGroupId": "G11",
+      "kind": "NMOS",
+      "xUm": 23.75,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N1",
+          "xUm": 24,
+          "yUm": 5,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G11_n18",
+          "xUm": 23.85,
+          "yUm": 5,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G11_n19",
+          "xUm": 24.15,
+          "yUm": 5,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M48",
+      "gateGroupId": "G11",
+      "kind": "NMOS",
+      "xUm": 24.5,
+      "yUm": 4.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G11_n18",
+          "xUm": 24.75,
+          "yUm": 4.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N6",
+          "xUm": 24.6,
+          "yUm": 4.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 24.9,
+          "yUm": 4.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M49",
+      "gateGroupId": "G13",
+      "kind": "PMOS",
+      "xUm": 1.25,
+      "yUm": 7.75,
+      "widthUm": 0.5,
+      "heightUm": 1,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N2",
+          "xUm": 1.5,
+          "yUm": 8.25,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G13_n21",
+          "xUm": 1.35,
+          "yUm": 8.25,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 1.65,
+          "yUm": 8.25,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M50",
+      "gateGroupId": "G13",
+      "kind": "PMOS",
+      "xUm": 2,
+      "yUm": 7.75,
+      "widthUm": 0.5,
+      "heightUm": 1,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N6",
+          "xUm": 2.25,
+          "yUm": 8.25,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G13_n20",
+          "xUm": 2.1,
+          "yUm": 8.25,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "G13_n21",
+          "xUm": 2.4,
+          "yUm": 8.25,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M53",
+      "gateGroupId": "G13",
+      "kind": "PMOS",
+      "xUm": 2.75,
+      "yUm": 7.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G13_n20",
+          "xUm": 3,
+          "yUm": 8,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N7",
+          "xUm": 2.85,
+          "yUm": 8,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 3.15,
+          "yUm": 8,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M51",
+      "gateGroupId": "G13",
+      "kind": "NMOS",
+      "xUm": 1.25,
+      "yUm": 10.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N2",
+          "xUm": 1.5,
+          "yUm": 10.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G13_n20",
+          "xUm": 1.35,
+          "yUm": 10.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 1.65,
+          "yUm": 10.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M52",
+      "gateGroupId": "G13",
+      "kind": "NMOS",
+      "xUm": 2,
+      "yUm": 10.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N6",
+          "xUm": 2.25,
+          "yUm": 10.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G13_n20",
+          "xUm": 2.1,
+          "yUm": 10.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 2.4,
+          "yUm": 10.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M54",
+      "gateGroupId": "G13",
+      "kind": "NMOS",
+      "xUm": 2.75,
+      "yUm": 10.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G13_n20",
+          "xUm": 3,
+          "yUm": 10.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "N7",
+          "xUm": 2.85,
+          "yUm": 10.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 3.15,
+          "yUm": 10.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M55",
+      "gateGroupId": "G14",
+      "kind": "PMOS",
+      "xUm": 4.5,
+      "yUm": 7.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N7",
+          "xUm": 4.75,
+          "yUm": 8,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G14_n22",
+          "xUm": 4.6,
+          "yUm": 8,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 4.9,
+          "yUm": 8,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M57",
+      "gateGroupId": "G14",
+      "kind": "PMOS",
+      "xUm": 5.25,
+      "yUm": 7.75,
+      "widthUm": 0.5,
+      "heightUm": 0.5,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G14_n22",
+          "xUm": 5.5,
+          "yUm": 8,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "FA_COUT",
+          "xUm": 5.35,
+          "yUm": 8,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "VDD",
+          "xUm": 5.65,
+          "yUm": 8,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M56",
+      "gateGroupId": "G14",
+      "kind": "NMOS",
+      "xUm": 4.5,
+      "yUm": 10.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "N7",
+          "xUm": 4.75,
+          "yUm": 10.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "G14_n22",
+          "xUm": 4.6,
+          "yUm": 10.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 4.9,
+          "yUm": 10.95,
+          "layer": "M1"
+        }
+      ]
+    },
+    {
+      "id": "M58",
+      "gateGroupId": "G14",
+      "kind": "NMOS",
+      "xUm": 5.25,
+      "yUm": 10.75,
+      "widthUm": 0.5,
+      "heightUm": 0.4,
+      "terminals": [
+        {
+          "name": "G",
+          "net": "G14_n22",
+          "xUm": 5.5,
+          "yUm": 10.95,
+          "layer": "POLY"
+        },
+        {
+          "name": "D",
+          "net": "FA_COUT",
+          "xUm": 5.35,
+          "yUm": 10.95,
+          "layer": "M1"
+        },
+        {
+          "name": "S",
+          "net": "GND",
+          "xUm": 5.65,
+          "yUm": 10.95,
+          "layer": "M1"
+        }
+      ]
+    }
+  ],
+  "routedNets": [
+    {
+      "net": "A",
+      "segments": [
+        {
+          "x1Um": 1.5,
+          "y1Um": 2,
+          "x2Um": 1.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 1.5,
+          "y1Um": 5,
+          "x2Um": 3,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3,
+          "y1Um": 5,
+          "x2Um": 3,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 3,
+          "y1Um": 2,
+          "x2Um": 3,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3,
+          "y1Um": 5,
+          "x2Um": 9.5,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 9.5,
+          "y1Um": 5,
+          "x2Um": 9.5,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 9.5,
+          "y1Um": 2,
+          "x2Um": 10.25,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10.25,
+          "y1Um": 2,
+          "x2Um": 10.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 1.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 3,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 9.5,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 10.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 23.75,
+      "bendCount": 3
+    },
+    {
+      "net": "G1_n1",
+      "segments": [
+        {
+          "x1Um": 1.25,
+          "y1Um": 2,
+          "x2Um": 1.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 1.25,
+          "y1Um": 5,
+          "x2Um": 1.25,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 1.25,
+          "y1Um": 5.25,
+          "x2Um": 4.5,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.5,
+          "y1Um": 5.25,
+          "x2Um": 4.5,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 4.5,
+          "y1Um": 2,
+          "x2Um": 4.5,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 1.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 4.5,
+          "yUm": 5.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 12.75,
+      "bendCount": 2
+    },
+    {
+      "net": "B",
+      "segments": [
+        {
+          "x1Um": 2.25,
+          "y1Um": 2,
+          "x2Um": 2.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2.25,
+          "y1Um": 5,
+          "x2Um": 2.25,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2.25,
+          "y1Um": 2.25,
+          "x2Um": 2.75,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2.75,
+          "y1Um": 2.25,
+          "x2Um": 2.75,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2.75,
+          "y1Um": 1.75,
+          "x2Um": 3.75,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3.75,
+          "y1Um": 1.75,
+          "x2Um": 3.75,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3.75,
+          "y1Um": 2,
+          "x2Um": 3.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 3.75,
+          "y1Um": 5,
+          "x2Um": 3.75,
+          "y2Um": 4.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3.75,
+          "y1Um": 4.75,
+          "x2Um": 9.5,
+          "y2Um": 4.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 9.5,
+          "y1Um": 4.75,
+          "x2Um": 9.5,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 9.5,
+          "y1Um": 5,
+          "x2Um": 10,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10,
+          "y1Um": 5,
+          "x2Um": 10,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 10,
+          "y1Um": 2,
+          "x2Um": 10.25,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 2.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 3.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 10,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 21,
+      "bendCount": 8
+    },
+    {
+      "net": "G1_n2",
+      "segments": [
+        {
+          "x1Um": 2,
+          "y1Um": 2,
+          "x2Um": 2,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2,
+          "y1Um": 5,
+          "x2Um": 2,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2,
+          "y1Um": 2.25,
+          "x2Um": 1.75,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 1.75,
+          "y1Um": 2.25,
+          "x2Um": 1.75,
+          "y2Um": 1.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 1.75,
+          "y1Um": 1.5,
+          "x2Um": 5.25,
+          "y2Um": 1.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5.25,
+          "y1Um": 1.5,
+          "x2Um": 5.25,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5.25,
+          "y1Um": 2,
+          "x2Um": 5.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 2,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 5.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 13.75,
+      "bendCount": 4
+    },
+    {
+      "net": "G1_n3",
+      "segments": [
+        {
+          "x1Um": 2.75,
+          "y1Um": 2,
+          "x2Um": 2.75,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2.75,
+          "y1Um": 1.75,
+          "x2Um": 3.5,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 3.5,
+          "y1Um": 1.75,
+          "x2Um": 3.5,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 3.5,
+          "y1Um": 2,
+          "x2Um": 3.5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3.5,
+          "y1Um": 2.25,
+          "x2Um": 4.25,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.25,
+          "y1Um": 2.25,
+          "x2Um": 4.25,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.25,
+          "y1Um": 1.75,
+          "x2Um": 4.75,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.75,
+          "y1Um": 1.75,
+          "x2Um": 4.75,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.75,
+          "y1Um": 2,
+          "x2Um": 5,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5,
+          "y1Um": 2,
+          "x2Um": 5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5,
+          "y1Um": 2.25,
+          "x2Um": 5.5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5.5,
+          "y1Um": 2.25,
+          "x2Um": 5.5,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 2.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 4.75,
+      "bendCount": 9
+    },
+    {
+      "net": "N1",
+      "segments": [
+        {
+          "x1Um": 3.5,
+          "y1Um": 5,
+          "x2Um": 3.5,
+          "y2Um": 2.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3.5,
+          "y1Um": 2.5,
+          "x2Um": 4.25,
+          "y2Um": 2.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.25,
+          "y1Um": 2.5,
+          "x2Um": 4.25,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 4.25,
+          "y1Um": 2,
+          "x2Um": 4,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4,
+          "y1Um": 2,
+          "x2Um": 4,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 4,
+          "y1Um": 1.75,
+          "x2Um": 5,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 5,
+          "y1Um": 1.75,
+          "x2Um": 5,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 5,
+          "y1Um": 2,
+          "x2Um": 5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 5,
+          "y1Um": 5,
+          "x2Um": 5,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5,
+          "y1Um": 5.25,
+          "x2Um": 7,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 7,
+          "y1Um": 5.25,
+          "x2Um": 7,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 7,
+          "y1Um": 2,
+          "x2Um": 7.25,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 7.25,
+          "y1Um": 2,
+          "x2Um": 7.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 7.25,
+          "y1Um": 5,
+          "x2Um": 7,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 7,
+          "y1Um": 5,
+          "x2Um": 7,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 7,
+          "y1Um": 2.25,
+          "x2Um": 15.25,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 15.25,
+          "y1Um": 2.25,
+          "x2Um": 15.25,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 15.25,
+          "y1Um": 2,
+          "x2Um": 15.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 15.25,
+          "y1Um": 5,
+          "x2Um": 16.75,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 16.75,
+          "y1Um": 5,
+          "x2Um": 16.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 16.75,
+          "y1Um": 2,
+          "x2Um": 16.75,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 16.75,
+          "y1Um": 5,
+          "x2Um": 23.25,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.25,
+          "y1Um": 5,
+          "x2Um": 23.25,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 23.25,
+          "y1Um": 2,
+          "x2Um": 24,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 24,
+          "y1Um": 2,
+          "x2Um": 24,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 4.25,
+          "yUm": 2.5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 4,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 7,
+          "yUm": 5.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 7.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 15.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 16.75,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 23.25,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 24,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 52.5,
+      "bendCount": 14
+    },
+    {
+      "net": "G1_n5",
+      "segments": [
+        {
+          "x1Um": 2.75,
+          "y1Um": 5,
+          "x2Um": 2.75,
+          "y2Um": 5.25,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2.75,
+          "y1Um": 5.25,
+          "x2Um": 4,
+          "y2Um": 5.25,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 4,
+          "y1Um": 5.25,
+          "x2Um": 4,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 2.75,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 1.75,
+      "bendCount": 2
+    },
+    {
+      "net": "G1_n6",
+      "segments": [
+        {
+          "x1Um": 4.25,
+          "y1Um": 5,
+          "x2Um": 4.25,
+          "y2Um": 5.5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 4.25,
+          "y1Um": 5.5,
+          "x2Um": 5.5,
+          "y2Um": 5.5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 5.5,
+          "y1Um": 5.5,
+          "x2Um": 5.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 4.25,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 2.25,
+      "bendCount": 2
+    },
+    {
+      "net": "G2_n7",
+      "segments": [
+        {
+          "x1Um": 6.75,
+          "y1Um": 2,
+          "x2Um": 6.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 6.75,
+          "y1Um": 5,
+          "x2Um": 6.75,
+          "y2Um": 5.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 6.75,
+          "y1Um": 5.5,
+          "x2Um": 7.75,
+          "y2Um": 5.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 7.75,
+          "y1Um": 5.5,
+          "x2Um": 7.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 7.75,
+          "y1Um": 2,
+          "x2Um": 8,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 8,
+          "y1Um": 2,
+          "x2Um": 8,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 8,
+          "y1Um": 5,
+          "x2Um": 7.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 6.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 7.75,
+          "yUm": 5.5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 8,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 11.5,
+      "bendCount": 4
+    },
+    {
+      "net": "HA_SUM",
+      "segments": [
+        {
+          "x1Um": 7.5,
+          "y1Um": 2,
+          "x2Um": 7.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 7.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 3,
+      "bendCount": 0
+    },
+    {
+      "net": "G3_n8",
+      "segments": [
+        {
+          "x1Um": 9.25,
+          "y1Um": 2,
+          "x2Um": 9.25,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 9.25,
+          "y1Um": 1.75,
+          "x2Um": 10,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10,
+          "y1Um": 1.75,
+          "x2Um": 10,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10,
+          "y1Um": 2,
+          "x2Um": 10,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10,
+          "y1Um": 5,
+          "x2Um": 11,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 11,
+          "y1Um": 5,
+          "x2Um": 11,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 11,
+          "y1Um": 2,
+          "x2Um": 11.25,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 11.25,
+          "y1Um": 2,
+          "x2Um": 11.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 11.25,
+          "y1Um": 5,
+          "x2Um": 11,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 11,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 11.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 11.75,
+      "bendCount": 5
+    },
+    {
+      "net": "N2",
+      "segments": [
+        {
+          "x1Um": 1.5,
+          "y1Um": 8.25,
+          "x2Um": 1.5,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 1.5,
+          "y1Um": 11,
+          "x2Um": 10.75,
+          "y2Um": 11,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10.75,
+          "y1Um": 11,
+          "x2Um": 10.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 10.75,
+          "y1Um": 2,
+          "x2Um": 10.5,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10.5,
+          "y1Um": 2,
+          "x2Um": 10.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 10.5,
+          "y1Um": 5,
+          "x2Um": 10.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 10.75,
+          "y1Um": 5,
+          "x2Um": 10.75,
+          "y2Um": 2.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10.75,
+          "y1Um": 2.5,
+          "x2Um": 12.75,
+          "y2Um": 2.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 12.75,
+          "y1Um": 2.5,
+          "x2Um": 12.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 12.75,
+          "y1Um": 2,
+          "x2Um": 13,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 13,
+          "y1Um": 2,
+          "x2Um": 13,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 13,
+          "y1Um": 5,
+          "x2Um": 12.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 1.5,
+          "yUm": 8.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 10.75,
+          "yUm": 11,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 10.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 12.75,
+          "yUm": 2.5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 13,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 33,
+      "bendCount": 7
+    },
+    {
+      "net": "G3_n9",
+      "segments": [
+        {
+          "x1Um": 9.25,
+          "y1Um": 5,
+          "x2Um": 9.25,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 9.25,
+          "y1Um": 5.25,
+          "x2Um": 10.5,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 10.5,
+          "y1Um": 5.25,
+          "x2Um": 10.5,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [],
+      "totalLengthUm": 1.75,
+      "bendCount": 2
+    },
+    {
+      "net": "G4_n10",
+      "segments": [
+        {
+          "x1Um": 12.5,
+          "y1Um": 2,
+          "x2Um": 12.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 12.5,
+          "y1Um": 5,
+          "x2Um": 13.5,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 13.5,
+          "y1Um": 5,
+          "x2Um": 13.5,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 13.5,
+          "y1Um": 2,
+          "x2Um": 13.75,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 13.75,
+          "y1Um": 2,
+          "x2Um": 13.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 13.75,
+          "y1Um": 5,
+          "x2Um": 13.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 12.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 13.5,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 13.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 10.5,
+      "bendCount": 3
+    },
+    {
+      "net": "HA_CARRY",
+      "segments": [
+        {
+          "x1Um": 13.25,
+          "y1Um": 2,
+          "x2Um": 13.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 13.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 3,
+      "bendCount": 0
+    },
+    {
+      "net": "G9_n11",
+      "segments": [
+        {
+          "x1Um": 15,
+          "y1Um": 2,
+          "x2Um": 15,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 15,
+          "y1Um": 5,
+          "x2Um": 15,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 15,
+          "y1Um": 5.25,
+          "x2Um": 18.25,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18.25,
+          "y1Um": 5.25,
+          "x2Um": 18.25,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 18.25,
+          "y1Um": 2,
+          "x2Um": 18.25,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 15,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 18.25,
+          "yUm": 5.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 12.75,
+      "bendCount": 2
+    },
+    {
+      "net": "CIN",
+      "segments": [
+        {
+          "x1Um": 16,
+          "y1Um": 2,
+          "x2Um": 16,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 16,
+          "y1Um": 5,
+          "x2Um": 16,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 16,
+          "y1Um": 2.25,
+          "x2Um": 16.5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 16.5,
+          "y1Um": 2.25,
+          "x2Um": 16.5,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 16.5,
+          "y1Um": 1.75,
+          "x2Um": 17.5,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 17.5,
+          "y1Um": 1.75,
+          "x2Um": 17.5,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 17.5,
+          "y1Um": 2,
+          "x2Um": 17.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 17.5,
+          "y1Um": 5,
+          "x2Um": 17.5,
+          "y2Um": 4.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 17.5,
+          "y1Um": 4.75,
+          "x2Um": 23.25,
+          "y2Um": 4.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.25,
+          "y1Um": 4.75,
+          "x2Um": 23.25,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.25,
+          "y1Um": 5,
+          "x2Um": 23.75,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.75,
+          "y1Um": 5,
+          "x2Um": 23.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 23.75,
+          "y1Um": 2,
+          "x2Um": 24,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 16,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 17.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 23.75,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 21,
+      "bendCount": 8
+    },
+    {
+      "net": "G9_n12",
+      "segments": [
+        {
+          "x1Um": 15.75,
+          "y1Um": 2,
+          "x2Um": 15.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 15.75,
+          "y1Um": 5,
+          "x2Um": 15.75,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 15.75,
+          "y1Um": 2.25,
+          "x2Um": 15.5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 15.5,
+          "y1Um": 2.25,
+          "x2Um": 15.5,
+          "y2Um": 1.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 15.5,
+          "y1Um": 1.5,
+          "x2Um": 19,
+          "y2Um": 1.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 19,
+          "y1Um": 1.5,
+          "x2Um": 19,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 19,
+          "y1Um": 2,
+          "x2Um": 19,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 15.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 19,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 13.75,
+      "bendCount": 4
+    },
+    {
+      "net": "G9_n13",
+      "segments": [
+        {
+          "x1Um": 16.5,
+          "y1Um": 2,
+          "x2Um": 16.5,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 16.5,
+          "y1Um": 1.75,
+          "x2Um": 17.25,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 17.25,
+          "y1Um": 1.75,
+          "x2Um": 17.25,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 17.25,
+          "y1Um": 2,
+          "x2Um": 17.25,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 17.25,
+          "y1Um": 2.25,
+          "x2Um": 18,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18,
+          "y1Um": 2.25,
+          "x2Um": 18,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18,
+          "y1Um": 1.75,
+          "x2Um": 18.5,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18.5,
+          "y1Um": 1.75,
+          "x2Um": 18.5,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18.5,
+          "y1Um": 2,
+          "x2Um": 18.75,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18.75,
+          "y1Um": 2,
+          "x2Um": 18.75,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18.75,
+          "y1Um": 2.25,
+          "x2Um": 19.25,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 19.25,
+          "y1Um": 2.25,
+          "x2Um": 19.25,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 16.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 4.75,
+      "bendCount": 9
+    },
+    {
+      "net": "N5",
+      "segments": [
+        {
+          "x1Um": 17.25,
+          "y1Um": 5,
+          "x2Um": 17.25,
+          "y2Um": 2.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 17.25,
+          "y1Um": 2.5,
+          "x2Um": 18,
+          "y2Um": 2.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18,
+          "y1Um": 2.5,
+          "x2Um": 18,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 18,
+          "y1Um": 2,
+          "x2Um": 17.75,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 17.75,
+          "y1Um": 2,
+          "x2Um": 17.75,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 17.75,
+          "y1Um": 1.75,
+          "x2Um": 18.75,
+          "y2Um": 1.75,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 18.75,
+          "y1Um": 1.75,
+          "x2Um": 18.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 18.75,
+          "y1Um": 2,
+          "x2Um": 18.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 18.75,
+          "y1Um": 5,
+          "x2Um": 18.75,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 18.75,
+          "y1Um": 5.25,
+          "x2Um": 20.75,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 20.75,
+          "y1Um": 5.25,
+          "x2Um": 20.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 20.75,
+          "y1Um": 2,
+          "x2Um": 21,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 21,
+          "y1Um": 2,
+          "x2Um": 21,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 21,
+          "y1Um": 5,
+          "x2Um": 20.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 18,
+          "yUm": 2.5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 17.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 18.75,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 20.75,
+          "yUm": 5.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 21,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 17.5,
+      "bendCount": 9
+    },
+    {
+      "net": "G9_n15",
+      "segments": [
+        {
+          "x1Um": 16.5,
+          "y1Um": 5,
+          "x2Um": 16.5,
+          "y2Um": 5.25,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 16.5,
+          "y1Um": 5.25,
+          "x2Um": 17.75,
+          "y2Um": 5.25,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 17.75,
+          "y1Um": 5.25,
+          "x2Um": 17.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 16.5,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 1.75,
+      "bendCount": 2
+    },
+    {
+      "net": "G9_n16",
+      "segments": [
+        {
+          "x1Um": 18,
+          "y1Um": 5,
+          "x2Um": 18,
+          "y2Um": 5.5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 18,
+          "y1Um": 5.5,
+          "x2Um": 19.25,
+          "y2Um": 5.5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 19.25,
+          "y1Um": 5.5,
+          "x2Um": 19.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 18,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 2.25,
+      "bendCount": 2
+    },
+    {
+      "net": "G10_n17",
+      "segments": [
+        {
+          "x1Um": 20.5,
+          "y1Um": 2,
+          "x2Um": 20.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 20.5,
+          "y1Um": 5,
+          "x2Um": 20.5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 20.5,
+          "y1Um": 2.25,
+          "x2Um": 21.5,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 21.5,
+          "y1Um": 2.25,
+          "x2Um": 21.5,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 21.5,
+          "y1Um": 2,
+          "x2Um": 21.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 20.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 21.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 10,
+      "bendCount": 2
+    },
+    {
+      "net": "FA_SUM",
+      "segments": [
+        {
+          "x1Um": 21.25,
+          "y1Um": 2,
+          "x2Um": 21.25,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 21.25,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 3,
+      "bendCount": 0
+    },
+    {
+      "net": "G11_n18",
+      "segments": [
+        {
+          "x1Um": 23,
+          "y1Um": 2,
+          "x2Um": 23,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23,
+          "y1Um": 2.25,
+          "x2Um": 23.75,
+          "y2Um": 2.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.75,
+          "y1Um": 2.25,
+          "x2Um": 23.75,
+          "y2Um": 2,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.75,
+          "y1Um": 2,
+          "x2Um": 23.75,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.75,
+          "y1Um": 1.75,
+          "x2Um": 23.5,
+          "y2Um": 1.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23.5,
+          "y1Um": 1.75,
+          "x2Um": 23.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 23.5,
+          "y1Um": 5,
+          "x2Um": 23.75,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 23.75,
+          "y1Um": 5,
+          "x2Um": 24.75,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 24.75,
+          "y1Um": 5,
+          "x2Um": 24.75,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 24.75,
+          "y1Um": 2,
+          "x2Um": 24.75,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 23.5,
+          "yUm": 1.75,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 24.75,
+          "yUm": 5,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 12.25,
+      "bendCount": 6
+    },
+    {
+      "net": "N6",
+      "segments": [
+        {
+          "x1Um": 2.25,
+          "y1Um": 8.25,
+          "x2Um": 2.25,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2.25,
+          "y1Um": 10.95,
+          "x2Um": 24.6,
+          "y2Um": 10.95,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 24.6,
+          "y1Um": 10.95,
+          "x2Um": 24.6,
+          "y2Um": 2,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 24.5,
+          "y1Um": 2,
+          "x2Um": 24.5,
+          "y2Um": 5,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 2.25,
+          "yUm": 8.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 24.6,
+          "yUm": 10.95,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 24.5,
+          "yUm": 2,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 37.05,
+      "bendCount": 1
+    },
+    {
+      "net": "G11_n19",
+      "segments": [
+        {
+          "x1Um": 23,
+          "y1Um": 5,
+          "x2Um": 23,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 23,
+          "y1Um": 5.25,
+          "x2Um": 24.25,
+          "y2Um": 5.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 24.25,
+          "y1Um": 5.25,
+          "x2Um": 24.25,
+          "y2Um": 5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [],
+      "totalLengthUm": 1.75,
+      "bendCount": 2
+    },
+    {
+      "net": "G13_n21",
+      "segments": [
+        {
+          "x1Um": 1.25,
+          "y1Um": 8.25,
+          "x2Um": 1.25,
+          "y2Um": 8.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 1.25,
+          "y1Um": 8.5,
+          "x2Um": 2.5,
+          "y2Um": 8.5,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2.5,
+          "y1Um": 8.5,
+          "x2Um": 2.5,
+          "y2Um": 8.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        }
+      ],
+      "vias": [],
+      "totalLengthUm": 1.75,
+      "bendCount": 2
+    },
+    {
+      "net": "G13_n20",
+      "segments": [
+        {
+          "x1Um": 1.25,
+          "y1Um": 11,
+          "x2Um": 1.25,
+          "y2Um": 8,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 1.25,
+          "y1Um": 8,
+          "x2Um": 2,
+          "y2Um": 8,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2,
+          "y1Um": 8,
+          "x2Um": 2,
+          "y2Um": 8.25,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2,
+          "y1Um": 8.25,
+          "x2Um": 1.75,
+          "y2Um": 8.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 1.75,
+          "y1Um": 8.25,
+          "x2Um": 1.75,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 1.75,
+          "y1Um": 11,
+          "x2Um": 2,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2,
+          "y1Um": 11,
+          "x2Um": 2,
+          "y2Um": 8.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2,
+          "y1Um": 8.75,
+          "x2Um": 3,
+          "y2Um": 8.75,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3,
+          "y1Um": 8.75,
+          "x2Um": 3,
+          "y2Um": 8,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 3,
+          "y1Um": 8,
+          "x2Um": 3,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 1.25,
+          "yUm": 11,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 1.75,
+          "yUm": 8.25,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 3,
+          "yUm": 8,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 14.25,
+      "bendCount": 6
+    },
+    {
+      "net": "N7",
+      "segments": [
+        {
+          "x1Um": 2.75,
+          "y1Um": 8,
+          "x2Um": 2.75,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 2.75,
+          "y1Um": 11,
+          "x2Um": 2.75,
+          "y2Um": 9,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 2.75,
+          "y1Um": 9,
+          "x2Um": 4.75,
+          "y2Um": 9,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.75,
+          "y1Um": 9,
+          "x2Um": 4.75,
+          "y2Um": 8,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.75,
+          "y1Um": 8,
+          "x2Um": 4.75,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 2.75,
+          "yUm": 8,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 4.75,
+          "yUm": 8,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 11,
+      "bendCount": 2
+    },
+    {
+      "net": "G14_n22",
+      "segments": [
+        {
+          "x1Um": 4.5,
+          "y1Um": 8,
+          "x2Um": 4.5,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        },
+        {
+          "x1Um": 4.5,
+          "y1Um": 11,
+          "x2Um": 4.5,
+          "y2Um": 9.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 4.5,
+          "y1Um": 9.25,
+          "x2Um": 5.5,
+          "y2Um": 9.25,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5.5,
+          "y1Um": 9.25,
+          "x2Um": 5.5,
+          "y2Um": 8,
+          "widthUm": 0.15,
+          "layer": "M1"
+        },
+        {
+          "x1Um": 5.5,
+          "y1Um": 8,
+          "x2Um": 5.5,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 4.5,
+          "yUm": 8,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        },
+        {
+          "xUm": 5.5,
+          "yUm": 8,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 10,
+      "bendCount": 2
+    },
+    {
+      "net": "FA_COUT",
+      "segments": [
+        {
+          "x1Um": 5.25,
+          "y1Um": 8,
+          "x2Um": 5.25,
+          "y2Um": 11,
+          "widthUm": 0.2,
+          "layer": "M2"
+        }
+      ],
+      "vias": [
+        {
+          "xUm": 5.25,
+          "yUm": 8,
+          "fromLayer": "M1",
+          "toLayer": "M2"
+        }
+      ],
+      "totalLengthUm": 3,
+      "bendCount": 0
+    }
+  ],
+  "parasitics": [
+    {
+      "net": "A",
+      "wireResistanceOhm": 29.267,
+      "wireCapacitanceFf": 4.275,
+      "couplingCapacitanceFf": 0.32,
+      "loadCapacitanceFf": 8.595,
+      "crosstalkScore": 0.037,
+      "adjacentNets": [
+        "G1_n1",
+        "B",
+        "G1_n2",
+        "N1",
+        "G2_n7",
+        "G3_n8",
+        "N2"
+      ]
+    },
+    {
+      "net": "G1_n1",
+      "wireResistanceOhm": 15.029,
+      "wireCapacitanceFf": 2.295,
+      "couplingCapacitanceFf": 0.14,
+      "loadCapacitanceFf": 4.835,
+      "crosstalkScore": 0.029,
+      "adjacentNets": [
+        "A",
+        "B",
+        "G1_n2",
+        "N1"
+      ]
+    },
+    {
+      "net": "B",
+      "wireResistanceOhm": 23.579,
+      "wireCapacitanceFf": 3.78,
+      "couplingCapacitanceFf": 0.48,
+      "loadCapacitanceFf": 8.26,
+      "crosstalkScore": 0.058,
+      "adjacentNets": [
+        "A",
+        "G1_n1",
+        "G1_n2",
+        "G1_n3",
+        "N1",
+        "G2_n7",
+        "G3_n8",
+        "N2",
+        "G3_n9"
+      ]
+    },
+    {
+      "net": "G1_n2",
+      "wireResistanceOhm": 15.633,
+      "wireCapacitanceFf": 2.475,
+      "couplingCapacitanceFf": 0.24,
+      "loadCapacitanceFf": 5.115,
+      "crosstalkScore": 0.047,
+      "adjacentNets": [
+        "A",
+        "G1_n1",
+        "B",
+        "G1_n3",
+        "N1"
+      ]
+    },
+    {
+      "net": "G1_n3",
+      "wireResistanceOhm": 7.179,
+      "wireCapacitanceFf": 0.855,
+      "couplingCapacitanceFf": 0.44,
+      "loadCapacitanceFf": 3.695,
+      "crosstalkScore": 0.119,
+      "adjacentNets": [
+        "B",
+        "G1_n2",
+        "N1"
+      ]
+    },
+    {
+      "net": "N1",
+      "wireResistanceOhm": 66.342,
+      "wireCapacitanceFf": 9.45,
+      "couplingCapacitanceFf": 0.74,
+      "loadCapacitanceFf": 18.99,
+      "crosstalkScore": 0.039,
+      "adjacentNets": [
+        "A",
+        "G1_n1",
+        "B",
+        "G1_n2",
+        "G1_n3",
+        "G2_n7",
+        "HA_SUM",
+        "G3_n8",
+        "N2",
+        "G9_n11",
+        "CIN",
+        "G9_n12",
+        "N5",
+        "G11_n18",
+        "N6"
+      ]
+    },
+    {
+      "net": "G1_n5",
+      "wireResistanceOhm": 5.438,
+      "wireCapacitanceFf": 0.315,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.155,
+      "crosstalkScore": 0.035,
+      "adjacentNets": [
+        "G1_n6"
+      ]
+    },
+    {
+      "net": "G1_n6",
+      "wireResistanceOhm": 5.563,
+      "wireCapacitanceFf": 0.405,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.245,
+      "crosstalkScore": 0.032,
+      "adjacentNets": [
+        "G1_n5"
+      ]
+    },
+    {
+      "net": "G2_n7",
+      "wireResistanceOhm": 18.371,
+      "wireCapacitanceFf": 2.07,
+      "couplingCapacitanceFf": 0.24,
+      "loadCapacitanceFf": 4.71,
+      "crosstalkScore": 0.051,
+      "adjacentNets": [
+        "A",
+        "B",
+        "N1",
+        "HA_SUM"
+      ]
+    },
+    {
+      "net": "HA_SUM",
+      "wireResistanceOhm": 5.75,
+      "wireCapacitanceFf": 0.54,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.38,
+      "crosstalkScore": 0.029,
+      "adjacentNets": [
+        "N1",
+        "G2_n7"
+      ]
+    },
+    {
+      "net": "G3_n8",
+      "wireResistanceOhm": 14.496,
+      "wireCapacitanceFf": 2.115,
+      "couplingCapacitanceFf": 0.26,
+      "loadCapacitanceFf": 5.575,
+      "crosstalkScore": 0.047,
+      "adjacentNets": [
+        "A",
+        "B",
+        "N1",
+        "N2",
+        "G3_n9"
+      ]
+    },
+    {
+      "net": "N2",
+      "wireResistanceOhm": 37.288,
+      "wireCapacitanceFf": 5.94,
+      "couplingCapacitanceFf": 0.32,
+      "loadCapacitanceFf": 10.26,
+      "crosstalkScore": 0.031,
+      "adjacentNets": [
+        "A",
+        "B",
+        "N1",
+        "G3_n8",
+        "G4_n10",
+        "HA_CARRY",
+        "N6",
+        "G13_n20"
+      ]
+    },
+    {
+      "net": "G3_n9",
+      "wireResistanceOhm": 0.933,
+      "wireCapacitanceFf": 0.315,
+      "couplingCapacitanceFf": 0.1,
+      "loadCapacitanceFf": 1.215,
+      "crosstalkScore": 0.082,
+      "adjacentNets": [
+        "B",
+        "G3_n8"
+      ]
+    },
+    {
+      "net": "G4_n10",
+      "wireResistanceOhm": 17.979,
+      "wireCapacitanceFf": 1.89,
+      "couplingCapacitanceFf": 0.16,
+      "loadCapacitanceFf": 4.45,
+      "crosstalkScore": 0.036,
+      "adjacentNets": [
+        "N2",
+        "HA_CARRY"
+      ]
+    },
+    {
+      "net": "HA_CARRY",
+      "wireResistanceOhm": 5.75,
+      "wireCapacitanceFf": 0.54,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.38,
+      "crosstalkScore": 0.029,
+      "adjacentNets": [
+        "N2",
+        "G4_n10"
+      ]
+    },
+    {
+      "net": "G9_n11",
+      "wireResistanceOhm": 15.029,
+      "wireCapacitanceFf": 2.295,
+      "couplingCapacitanceFf": 0.14,
+      "loadCapacitanceFf": 4.835,
+      "crosstalkScore": 0.029,
+      "adjacentNets": [
+        "N1",
+        "CIN",
+        "G9_n12",
+        "N5"
+      ]
+    },
+    {
+      "net": "CIN",
+      "wireResistanceOhm": 23.579,
+      "wireCapacitanceFf": 3.78,
+      "couplingCapacitanceFf": 0.48,
+      "loadCapacitanceFf": 8.26,
+      "crosstalkScore": 0.058,
+      "adjacentNets": [
+        "N1",
+        "G9_n11",
+        "G9_n12",
+        "G9_n13",
+        "N5",
+        "G11_n18",
+        "N6",
+        "G11_n19"
+      ]
+    },
+    {
+      "net": "G9_n12",
+      "wireResistanceOhm": 15.633,
+      "wireCapacitanceFf": 2.475,
+      "couplingCapacitanceFf": 0.28,
+      "loadCapacitanceFf": 5.155,
+      "crosstalkScore": 0.054,
+      "adjacentNets": [
+        "N1",
+        "G9_n11",
+        "CIN",
+        "G9_n13",
+        "N5"
+      ]
+    },
+    {
+      "net": "G9_n13",
+      "wireResistanceOhm": 7.179,
+      "wireCapacitanceFf": 0.855,
+      "couplingCapacitanceFf": 0.44,
+      "loadCapacitanceFf": 3.695,
+      "crosstalkScore": 0.119,
+      "adjacentNets": [
+        "CIN",
+        "G9_n12",
+        "N5"
+      ]
+    },
+    {
+      "net": "N5",
+      "wireResistanceOhm": 31.075,
+      "wireCapacitanceFf": 3.15,
+      "couplingCapacitanceFf": 0.34,
+      "loadCapacitanceFf": 7.49,
+      "crosstalkScore": 0.045,
+      "adjacentNets": [
+        "N1",
+        "G9_n11",
+        "CIN",
+        "G9_n12",
+        "G9_n13",
+        "G10_n17",
+        "FA_SUM"
+      ]
+    },
+    {
+      "net": "G9_n15",
+      "wireResistanceOhm": 5.438,
+      "wireCapacitanceFf": 0.315,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.155,
+      "crosstalkScore": 0.035,
+      "adjacentNets": [
+        "G9_n16"
+      ]
+    },
+    {
+      "net": "G9_n16",
+      "wireResistanceOhm": 5.563,
+      "wireCapacitanceFf": 0.405,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.245,
+      "crosstalkScore": 0.032,
+      "adjacentNets": [
+        "G9_n15"
+      ]
+    },
+    {
+      "net": "G10_n17",
+      "wireResistanceOhm": 13.633,
+      "wireCapacitanceFf": 1.8,
+      "couplingCapacitanceFf": 0.12,
+      "loadCapacitanceFf": 4.32,
+      "crosstalkScore": 0.028,
+      "adjacentNets": [
+        "N5",
+        "FA_SUM"
+      ]
+    },
+    {
+      "net": "FA_SUM",
+      "wireResistanceOhm": 5.75,
+      "wireCapacitanceFf": 0.54,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.38,
+      "crosstalkScore": 0.029,
+      "adjacentNets": [
+        "N5",
+        "G10_n17"
+      ]
+    },
+    {
+      "net": "G11_n18",
+      "wireResistanceOhm": 14.692,
+      "wireCapacitanceFf": 2.205,
+      "couplingCapacitanceFf": 0.22,
+      "loadCapacitanceFf": 5.625,
+      "crosstalkScore": 0.039,
+      "adjacentNets": [
+        "N1",
+        "CIN",
+        "N6",
+        "G11_n19"
+      ]
+    },
+    {
+      "net": "N6",
+      "wireResistanceOhm": 30.595,
+      "wireCapacitanceFf": 6.669,
+      "couplingCapacitanceFf": 0.12,
+      "loadCapacitanceFf": 9.189,
+      "crosstalkScore": 0.013,
+      "adjacentNets": [
+        "N1",
+        "N2",
+        "CIN",
+        "G11_n18",
+        "G13_n20",
+        "N7"
+      ]
+    },
+    {
+      "net": "G11_n19",
+      "wireResistanceOhm": 0.933,
+      "wireCapacitanceFf": 0.315,
+      "couplingCapacitanceFf": 0.1,
+      "loadCapacitanceFf": 1.215,
+      "crosstalkScore": 0.082,
+      "adjacentNets": [
+        "CIN",
+        "G11_n18"
+      ]
+    },
+    {
+      "net": "G13_n21",
+      "wireResistanceOhm": 0.933,
+      "wireCapacitanceFf": 0.315,
+      "couplingCapacitanceFf": 0.06,
+      "loadCapacitanceFf": 1.175,
+      "crosstalkScore": 0.051,
+      "adjacentNets": [
+        "G13_n20"
+      ]
+    },
+    {
+      "net": "G13_n20",
+      "wireResistanceOhm": 19.767,
+      "wireCapacitanceFf": 2.565,
+      "couplingCapacitanceFf": 0.2,
+      "loadCapacitanceFf": 5.965,
+      "crosstalkScore": 0.034,
+      "adjacentNets": [
+        "N2",
+        "N6",
+        "G13_n21",
+        "N7"
+      ]
+    },
+    {
+      "net": "N7",
+      "wireResistanceOhm": 14.167,
+      "wireCapacitanceFf": 1.98,
+      "couplingCapacitanceFf": 0.14,
+      "loadCapacitanceFf": 4.52,
+      "crosstalkScore": 0.031,
+      "adjacentNets": [
+        "N6",
+        "G13_n20",
+        "G14_n22",
+        "FA_COUT"
+      ]
+    },
+    {
+      "net": "G14_n22",
+      "wireResistanceOhm": 13.633,
+      "wireCapacitanceFf": 1.8,
+      "couplingCapacitanceFf": 0.12,
+      "loadCapacitanceFf": 4.32,
+      "crosstalkScore": 0.028,
+      "adjacentNets": [
+        "N7",
+        "FA_COUT"
+      ]
+    },
+    {
+      "net": "FA_COUT",
+      "wireResistanceOhm": 5.75,
+      "wireCapacitanceFf": 0.54,
+      "couplingCapacitanceFf": 0.04,
+      "loadCapacitanceFf": 1.38,
+      "crosstalkScore": 0.029,
+      "adjacentNets": [
+        "N7",
+        "G14_n22"
+      ]
+    }
+  ],
+  "drcViolations": [],
+  "congestionMetrics": {
+    "maxTrackDensity": 32,
+    "averageTrackDensity": 0.59,
+    "totalWireLengthUm": 384.8
+  },
+  "constraints": {
+    "timing": {
+      "clockPeriodPs": 5000,
+      "maxDelayPs": 4000
+    },
+    "power": {
+      "maxDynamicPowerMw": 5,
+      "supplyVoltageV": 1
+    },
+    "physical": {
+      "maxAreaUm2": 600
+    }
+  }
+}

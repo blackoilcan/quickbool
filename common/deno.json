@@ -1,0 +1,14 @@
+{
+  "name": "@quickbool/common",
+  "version": "1.0.0",
+  "exports": {
+    "./types": "./types/index.ts",
+    "./tech": "./tech/cmos_model.ts",
+    "./validators": "./validators/schema_validator.ts",
+    "./units": "./utilities/units.ts",
+    "./canvas": "./utilities/canvas_helpers.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@^1.0.10"
+  }
+}

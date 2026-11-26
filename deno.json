@@ -1,0 +1,25 @@
+{
+  "workspace": [
+    "./common",
+    "./stage1-parser",
+    "./stage2-ast-optimizer",
+    "./stage3-netlist-gen",
+    "./stage4-netlist-optimizer",
+    "./stage5-logic-simulator",
+    "./stage6-transistor-gen",
+    "./stage7-layout-router",
+    "./stage8-physical-simulator",
+    "./stage9-mask-generator",
+    "./integration"
+  ],
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["deno.window", "dom"]
+  },
+  "tasks": {
+    "test:common": "deno test --allow-read common/tests/",
+    "test:all": "deno test --allow-read --allow-write",
+    "quickbool": "deno run --allow-read --allow-write integration/pipeline.ts",
+    "serve": "deno run --allow-net --allow-read --allow-write integration/app.ts"
+  }
+}

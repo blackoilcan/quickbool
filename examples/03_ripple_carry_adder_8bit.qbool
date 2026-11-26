@@ -1,0 +1,47 @@
+// Circuit 3: 8-bit Ripple-Carry Adder using Arrays, Generate, and Module Reuse
+input A, B: bit[8];
+input CIN: bit;
+output SUM: bit[8];
+output COUT: bit;
+
+module FULL_ADDER(
+  input A: bit,
+  input B: bit,
+  input CIN: bit,
+  output SUM: bit,
+  output COUT: bit
+) {
+  wire S1, C1, C2;
+  S1 = A ^ B;
+  C1 = A & B;
+  SUM = S1 ^ CIN;
+  C2 = S1 & CIN;
+  COUT = C1 | C2;
+}
+
+wire C: bit[9];
+C[0] = CIN;
+
+generate i in 0..8 {
+  FULL_ADDER FA(
+    .A(A[i]),
+    .B(B[i]),
+    .CIN(C[i]),
+    .SUM(SUM[i]),
+    .COUT(C[i + 1])
+  );
+}
+
+COUT = C[8];
+
+timing {
+  clock_period = 10ns;
+  max_delay = 8ns;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 10mW;
+}
+physical {
+  max_area = 2500um2;
+}

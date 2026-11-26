@@ -1,0 +1,29 @@
+// Circuit 5: 4-bit Register and Synchronous Counter
+input CLK, RESET: bit;
+input D: bit[4];
+output Q: bit[4];
+output COUNT: bit[4];
+
+always @(posedge CLK) {
+  if (RESET) {
+    Q <= 0;
+    COUNT <= 0;
+  } else {
+    Q <= D;
+    COUNT <= COUNT + 1;
+  }
+}
+
+timing {
+  clock_period = 8ns;
+  max_delay = 6ns;
+  setup_time = 100ps;
+  hold_time = 50ps;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 10mW;
+}
+physical {
+  max_area = 2000um2;
+}

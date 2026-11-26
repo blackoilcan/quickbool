@@ -1,0 +1,238 @@
+{
+  "format": "QuickBOOL-Simulation",
+  "version": "1.0",
+  "generatedBy": "stage5-logic-simulator",
+  "timestamp": "2026-11-26T18:19:17.435Z",
+  "sourceFile": "examples/02_half_full_adder.qbool",
+  "mode": "truth_table",
+  "summary": {
+    "totalCases": 8,
+    "passed": 8,
+    "failed": 0,
+    "hasCombinationalLoop": false,
+    "undefinedOutputCount": 0
+  },
+  "testVectors": [
+    {
+      "index": 0,
+      "inputs": {
+        "A": "0",
+        "B": "0",
+        "CIN": "0"
+      },
+      "actualOutputs": {
+        "HA_SUM": "0",
+        "HA_CARRY": "0",
+        "FA_SUM": "0",
+        "FA_COUT": "0"
+      },
+      "passed": true
+    },
+    {
+      "index": 1,
+      "inputs": {
+        "A": "0",
+        "B": "0",
+        "CIN": "1"
+      },
+      "actualOutputs": {
+        "HA_SUM": "0",
+        "HA_CARRY": "0",
+        "FA_SUM": "1",
+        "FA_COUT": "0"
+      },
+      "passed": true
+    },
+    {
+      "index": 2,
+      "inputs": {
+        "A": "0",
+        "B": "1",
+        "CIN": "0"
+      },
+      "actualOutputs": {
+        "HA_SUM": "1",
+        "HA_CARRY": "0",
+        "FA_SUM": "1",
+        "FA_COUT": "0"
+      },
+      "passed": true
+    },
+    {
+      "index": 3,
+      "inputs": {
+        "A": "0",
+        "B": "1",
+        "CIN": "1"
+      },
+      "actualOutputs": {
+        "HA_SUM": "1",
+        "HA_CARRY": "0",
+        "FA_SUM": "0",
+        "FA_COUT": "1"
+      },
+      "passed": true
+    },
+    {
+      "index": 4,
+      "inputs": {
+        "A": "1",
+        "B": "0",
+        "CIN": "0"
+      },
+      "actualOutputs": {
+        "HA_SUM": "1",
+        "HA_CARRY": "0",
+        "FA_SUM": "1",
+        "FA_COUT": "0"
+      },
+      "passed": true
+    },
+    {
+      "index": 5,
+      "inputs": {
+        "A": "1",
+        "B": "0",
+        "CIN": "1"
+      },
+      "actualOutputs": {
+        "HA_SUM": "1",
+        "HA_CARRY": "0",
+        "FA_SUM": "0",
+        "FA_COUT": "1"
+      },
+      "passed": true
+    },
+    {
+      "index": 6,
+      "inputs": {
+        "A": "1",
+        "B": "1",
+        "CIN": "0"
+      },
+      "actualOutputs": {
+        "HA_SUM": "0",
+        "HA_CARRY": "1",
+        "FA_SUM": "0",
+        "FA_COUT": "1"
+      },
+      "passed": true
+    },
+    {
+      "index": 7,
+      "inputs": {
+        "A": "1",
+        "B": "1",
+        "CIN": "1"
+      },
+      "actualOutputs": {
+        "HA_SUM": "0",
+        "HA_CARRY": "1",
+        "FA_SUM": "1",
+        "FA_COUT": "1"
+      },
+      "passed": true
+    }
+  ],
+  "waveforms": [
+    {
+      "signal": "A",
+      "kind": "input",
+      "values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "signal": "B",
+      "kind": "input",
+      "values": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "signal": "CIN",
+      "kind": "input",
+      "values": [
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "signal": "HA_SUM",
+      "kind": "output",
+      "values": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "signal": "HA_CARRY",
+      "kind": "output",
+      "values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "signal": "FA_SUM",
+      "kind": "output",
+      "values": [
+        "0",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "signal": "FA_COUT",
+      "kind": "output",
+      "values": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "errors": []
+}

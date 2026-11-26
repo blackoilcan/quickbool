@@ -1,0 +1,999 @@
+{
+  "format": "QuickBOOL-TransistorNetlist",
+  "version": "1.0",
+  "generatedBy": "stage6-transistor-gen",
+  "timestamp": "2026-11-26T18:19:17.446Z",
+  "sourceFile": "examples/02_half_full_adder.qbool",
+  "technology": {
+    "name": "QuickBOOL-EduCMOS-100nm",
+    "supplyVoltageV": 1,
+    "nominalLengthNm": 100,
+    "nmosNominalWidthNm": 250,
+    "pmosNominalWidthNm": 500,
+    "vthNmosV": 0.25,
+    "vthPmosV": -0.25,
+    "nmosOnResistanceOhm": 1200,
+    "pmosOnResistanceOhm": 1200,
+    "gateCapacitanceFf": 0.8,
+    "staticLeakageNwPerTransistor": 1.5
+  },
+  "rails": {
+    "vdd": "VDD",
+    "gnd": "GND"
+  },
+  "primaryInputs": [
+    "A",
+    "B",
+    "CIN"
+  ],
+  "primaryOutputs": [
+    "HA_SUM",
+    "HA_CARRY",
+    "FA_SUM",
+    "FA_COUT"
+  ],
+  "clocks": [],
+  "nodes": [
+    "VDD",
+    "GND",
+    "G1_n1",
+    "G1_n2",
+    "G1_n3",
+    "G1_n4",
+    "G1_n5",
+    "G1_n6",
+    "A",
+    "B",
+    "N1",
+    "G2_n7",
+    "HA_SUM",
+    "G3_n8",
+    "G3_n9",
+    "N2",
+    "G4_n10",
+    "HA_CARRY",
+    "G9_n11",
+    "G9_n12",
+    "G9_n13",
+    "G9_n14",
+    "G9_n15",
+    "G9_n16",
+    "CIN",
+    "N5",
+    "G10_n17",
+    "FA_SUM",
+    "G11_n18",
+    "G11_n19",
+    "N6",
+    "G13_n20",
+    "G13_n21",
+    "N7",
+    "G14_n22",
+    "FA_COUT"
+  ],
+  "gateGroups": [
+    {
+      "gateId": "G1",
+      "gateType": "XOR2",
+      "transistorIds": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "N1"
+      ],
+      "internalNodes": [
+        "G1_n1",
+        "G1_n2",
+        "G1_n3",
+        "G1_n4",
+        "G1_n5",
+        "G1_n6"
+      ]
+    },
+    {
+      "gateId": "G2",
+      "gateType": "BUF",
+      "transistorIds": [
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ],
+      "inputs": [
+        "N1"
+      ],
+      "outputs": [
+        "HA_SUM"
+      ],
+      "internalNodes": [
+        "G2_n7"
+      ]
+    },
+    {
+      "gateId": "G3",
+      "gateType": "AND2",
+      "transistorIds": [
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ],
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "N2"
+      ],
+      "internalNodes": [
+        "G3_n8",
+        "G3_n9"
+      ]
+    },
+    {
+      "gateId": "G4",
+      "gateType": "BUF",
+      "transistorIds": [
+        "M23",
+        "M24",
+        "M25",
+        "M26"
+      ],
+      "inputs": [
+        "N2"
+      ],
+      "outputs": [
+        "HA_CARRY"
+      ],
+      "internalNodes": [
+        "G4_n10"
+      ]
+    },
+    {
+      "gateId": "G9",
+      "gateType": "XOR2",
+      "transistorIds": [
+        "M27",
+        "M28",
+        "M29",
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38"
+      ],
+      "inputs": [
+        "N1",
+        "CIN"
+      ],
+      "outputs": [
+        "N5"
+      ],
+      "internalNodes": [
+        "G9_n11",
+        "G9_n12",
+        "G9_n13",
+        "G9_n14",
+        "G9_n15",
+        "G9_n16"
+      ]
+    },
+    {
+      "gateId": "G10",
+      "gateType": "BUF",
+      "transistorIds": [
+        "M39",
+        "M40",
+        "M41",
+        "M42"
+      ],
+      "inputs": [
+        "N5"
+      ],
+      "outputs": [
+        "FA_SUM"
+      ],
+      "internalNodes": [
+        "G10_n17"
+      ]
+    },
+    {
+      "gateId": "G11",
+      "gateType": "AND2",
+      "transistorIds": [
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48"
+      ],
+      "inputs": [
+        "N1",
+        "CIN"
+      ],
+      "outputs": [
+        "N6"
+      ],
+      "internalNodes": [
+        "G11_n18",
+        "G11_n19"
+      ]
+    },
+    {
+      "gateId": "G13",
+      "gateType": "OR2",
+      "transistorIds": [
+        "M49",
+        "M50",
+        "M51",
+        "M52",
+        "M53",
+        "M54"
+      ],
+      "inputs": [
+        "N2",
+        "N6"
+      ],
+      "outputs": [
+        "N7"
+      ],
+      "internalNodes": [
+        "G13_n20",
+        "G13_n21"
+      ]
+    },
+    {
+      "gateId": "G14",
+      "gateType": "BUF",
+      "transistorIds": [
+        "M55",
+        "M56",
+        "M57",
+        "M58"
+      ],
+      "inputs": [
+        "N7"
+      ],
+      "outputs": [
+        "FA_COUT"
+      ],
+      "internalNodes": [
+        "G14_n22"
+      ]
+    }
+  ],
+  "transistors": [
+    {
+      "id": "M1",
+      "type": "PMOS",
+      "gate": "A",
+      "drain": "G1_n1",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M2",
+      "type": "NMOS",
+      "gate": "A",
+      "drain": "G1_n1",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M3",
+      "type": "PMOS",
+      "gate": "B",
+      "drain": "G1_n2",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M4",
+      "type": "NMOS",
+      "gate": "B",
+      "drain": "G1_n2",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M5",
+      "type": "PMOS",
+      "gate": "A",
+      "drain": "G1_n3",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M6",
+      "type": "PMOS",
+      "gate": "B",
+      "drain": "G1_n3",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M7",
+      "type": "PMOS",
+      "gate": "G1_n1",
+      "drain": "N1",
+      "source": "G1_n3",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M8",
+      "type": "PMOS",
+      "gate": "G1_n2",
+      "drain": "N1",
+      "source": "G1_n3",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M9",
+      "type": "NMOS",
+      "gate": "A",
+      "drain": "G1_n5",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M10",
+      "type": "NMOS",
+      "gate": "B",
+      "drain": "N1",
+      "source": "G1_n5",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M11",
+      "type": "NMOS",
+      "gate": "G1_n1",
+      "drain": "G1_n6",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M12",
+      "type": "NMOS",
+      "gate": "G1_n2",
+      "drain": "N1",
+      "source": "G1_n6",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G1"
+    },
+    {
+      "id": "M13",
+      "type": "PMOS",
+      "gate": "N1",
+      "drain": "G2_n7",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G2"
+    },
+    {
+      "id": "M14",
+      "type": "NMOS",
+      "gate": "N1",
+      "drain": "G2_n7",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G2"
+    },
+    {
+      "id": "M15",
+      "type": "PMOS",
+      "gate": "G2_n7",
+      "drain": "HA_SUM",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G2"
+    },
+    {
+      "id": "M16",
+      "type": "NMOS",
+      "gate": "G2_n7",
+      "drain": "HA_SUM",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G2"
+    },
+    {
+      "id": "M17",
+      "type": "PMOS",
+      "gate": "A",
+      "drain": "G3_n8",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G3"
+    },
+    {
+      "id": "M18",
+      "type": "PMOS",
+      "gate": "B",
+      "drain": "G3_n8",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G3"
+    },
+    {
+      "id": "M19",
+      "type": "NMOS",
+      "gate": "B",
+      "drain": "G3_n9",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G3"
+    },
+    {
+      "id": "M20",
+      "type": "NMOS",
+      "gate": "A",
+      "drain": "G3_n8",
+      "source": "G3_n9",
+      "body": "GND",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G3"
+    },
+    {
+      "id": "M21",
+      "type": "PMOS",
+      "gate": "G3_n8",
+      "drain": "N2",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G3"
+    },
+    {
+      "id": "M22",
+      "type": "NMOS",
+      "gate": "G3_n8",
+      "drain": "N2",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G3"
+    },
+    {
+      "id": "M23",
+      "type": "PMOS",
+      "gate": "N2",
+      "drain": "G4_n10",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G4"
+    },
+    {
+      "id": "M24",
+      "type": "NMOS",
+      "gate": "N2",
+      "drain": "G4_n10",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G4"
+    },
+    {
+      "id": "M25",
+      "type": "PMOS",
+      "gate": "G4_n10",
+      "drain": "HA_CARRY",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G4"
+    },
+    {
+      "id": "M26",
+      "type": "NMOS",
+      "gate": "G4_n10",
+      "drain": "HA_CARRY",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G4"
+    },
+    {
+      "id": "M27",
+      "type": "PMOS",
+      "gate": "N1",
+      "drain": "G9_n11",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M28",
+      "type": "NMOS",
+      "gate": "N1",
+      "drain": "G9_n11",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M29",
+      "type": "PMOS",
+      "gate": "CIN",
+      "drain": "G9_n12",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M30",
+      "type": "NMOS",
+      "gate": "CIN",
+      "drain": "G9_n12",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M31",
+      "type": "PMOS",
+      "gate": "N1",
+      "drain": "G9_n13",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M32",
+      "type": "PMOS",
+      "gate": "CIN",
+      "drain": "G9_n13",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M33",
+      "type": "PMOS",
+      "gate": "G9_n11",
+      "drain": "N5",
+      "source": "G9_n13",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M34",
+      "type": "PMOS",
+      "gate": "G9_n12",
+      "drain": "N5",
+      "source": "G9_n13",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M35",
+      "type": "NMOS",
+      "gate": "N1",
+      "drain": "G9_n15",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M36",
+      "type": "NMOS",
+      "gate": "CIN",
+      "drain": "N5",
+      "source": "G9_n15",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M37",
+      "type": "NMOS",
+      "gate": "G9_n11",
+      "drain": "G9_n16",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M38",
+      "type": "NMOS",
+      "gate": "G9_n12",
+      "drain": "N5",
+      "source": "G9_n16",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G9"
+    },
+    {
+      "id": "M39",
+      "type": "PMOS",
+      "gate": "N5",
+      "drain": "G10_n17",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G10"
+    },
+    {
+      "id": "M40",
+      "type": "NMOS",
+      "gate": "N5",
+      "drain": "G10_n17",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G10"
+    },
+    {
+      "id": "M41",
+      "type": "PMOS",
+      "gate": "G10_n17",
+      "drain": "FA_SUM",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G10"
+    },
+    {
+      "id": "M42",
+      "type": "NMOS",
+      "gate": "G10_n17",
+      "drain": "FA_SUM",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G10"
+    },
+    {
+      "id": "M43",
+      "type": "PMOS",
+      "gate": "N1",
+      "drain": "G11_n18",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G11"
+    },
+    {
+      "id": "M44",
+      "type": "PMOS",
+      "gate": "CIN",
+      "drain": "G11_n18",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G11"
+    },
+    {
+      "id": "M45",
+      "type": "NMOS",
+      "gate": "CIN",
+      "drain": "G11_n19",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G11"
+    },
+    {
+      "id": "M46",
+      "type": "NMOS",
+      "gate": "N1",
+      "drain": "G11_n18",
+      "source": "G11_n19",
+      "body": "GND",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G11"
+    },
+    {
+      "id": "M47",
+      "type": "PMOS",
+      "gate": "G11_n18",
+      "drain": "N6",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G11"
+    },
+    {
+      "id": "M48",
+      "type": "NMOS",
+      "gate": "G11_n18",
+      "drain": "N6",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G11"
+    },
+    {
+      "id": "M49",
+      "type": "PMOS",
+      "gate": "N2",
+      "drain": "G13_n21",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 1000,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G13"
+    },
+    {
+      "id": "M50",
+      "type": "PMOS",
+      "gate": "N6",
+      "drain": "G13_n20",
+      "source": "G13_n21",
+      "body": "VDD",
+      "widthNm": 1000,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G13"
+    },
+    {
+      "id": "M51",
+      "type": "NMOS",
+      "gate": "N2",
+      "drain": "G13_n20",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G13"
+    },
+    {
+      "id": "M52",
+      "type": "NMOS",
+      "gate": "N6",
+      "drain": "G13_n20",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G13"
+    },
+    {
+      "id": "M53",
+      "type": "PMOS",
+      "gate": "G13_n20",
+      "drain": "N7",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G13"
+    },
+    {
+      "id": "M54",
+      "type": "NMOS",
+      "gate": "G13_n20",
+      "drain": "N7",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G13"
+    },
+    {
+      "id": "M55",
+      "type": "PMOS",
+      "gate": "N7",
+      "drain": "G14_n22",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G14"
+    },
+    {
+      "id": "M56",
+      "type": "NMOS",
+      "gate": "N7",
+      "drain": "G14_n22",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G14"
+    },
+    {
+      "id": "M57",
+      "type": "PMOS",
+      "gate": "G14_n22",
+      "drain": "FA_COUT",
+      "source": "VDD",
+      "body": "VDD",
+      "widthNm": 500,
+      "lengthNm": 100,
+      "modelRef": "PMOS_100NM",
+      "gateGroupId": "G14"
+    },
+    {
+      "id": "M58",
+      "type": "NMOS",
+      "gate": "G14_n22",
+      "drain": "FA_COUT",
+      "source": "GND",
+      "body": "GND",
+      "widthNm": 250,
+      "lengthNm": 100,
+      "modelRef": "NMOS_100NM",
+      "gateGroupId": "G14"
+    }
+  ],
+  "capacitors": [],
+  "constraints": {
+    "timing": {
+      "clockPeriodPs": 5000,
+      "maxDelayPs": 4000
+    },
+    "power": {
+      "maxDynamicPowerMw": 5,
+      "supplyVoltageV": 1
+    },
+    "physical": {
+      "maxAreaUm2": 600
+    }
+  }
+}

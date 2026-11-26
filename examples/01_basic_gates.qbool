@@ -1,0 +1,23 @@
+// Circuit 1: Basic Logic Gates (AND, OR, NOT, NAND, NOR, XOR, XNOR)
+input A, B: bit;
+output Y_AND, Y_OR, Y_NOT, Y_NAND, Y_NOR, Y_XOR, Y_XNOR: bit;
+
+Y_AND  = A & B;
+Y_OR   = A | B;
+Y_NOT  = !A;
+Y_NAND = A NAND B;
+Y_NOR  = A NOR B;
+Y_XOR  = A ^ B;
+Y_XNOR = A ~^ B;
+
+timing {
+  clock_period = 4ns;
+  max_delay = 3ns;
+}
+power {
+  supply_voltage = 1.0V;
+  max_dynamic_power = 5mW;
+}
+physical {
+  max_area = 500um2;
+}

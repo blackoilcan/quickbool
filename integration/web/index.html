@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBOOL EDA Workbench</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">QB</span>
+      <div>
+        <h1>QuickBOOL EDA Toolchain</h1>
+        <p>TypeScript &bull; Deno &bull; 9-Stage RTL-to-Mask Pipeline</p>
+      </div>
+    </div>
+    <div class="controls">
+      <select id="exampleSelect"></select>
+      <button id="runBtn" class="primary">Run 9-Stage Pipeline</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="editor-pane">
+      <div class="pane-header">
+        <span>QuickBOOL Source (<code>.qbool</code>)</span>
+        <span id="statusBadge" class="badge idle">Ready</span>
+      </div>
+      <textarea id="codeEditor" spellcheck="false"></textarea>
+      <div id="errorBox" class="error-box hidden"></div>
+    </section>
+
+    <section class="viz-pane">
+      <nav class="stage-tabs" id="stageTabs">
+        <button data-stage="1" class="active">1. AST</button>
+        <button data-stage="2">2. AST Opt</button>
+        <button data-stage="3">3. Netlist</button>
+        <button data-stage="4">4. Netlist Opt</button>
+        <button data-stage="5">5. Logic Sim</button>
+        <button data-stage="6">6. CMOS</button>
+        <button data-stage="7">7. Layout</button>
+        <button data-stage="8">8. Physical</button>
+        <button data-stage="9">9. Mask</button>
+      </nav>
+
+      <div class="canvas-toolbar">
+        <div id="stageMetrics" class="metrics">Run the pipeline to inspect stage outputs.</div>
+        <div class="canvas-actions">
+          <button id="zoomInBtn">+</button>
+          <button id="zoomOutBtn">-</button>
+          <button id="resetViewBtn">Reset</button>
+          <button id="toggleJsonBtn">Toggle JSON</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="edaCanvas" width="960" height="540"></canvas>
+        <pre id="jsonInspector" class="json-inspector hidden"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
